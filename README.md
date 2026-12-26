@@ -30,7 +30,7 @@ Il s'adresse aux étudiants, développeurs débutants, curieux et à toute perso
 
 ## 🗺️ Le parcours d'une requête
 
-![Schéma de résolution DNS et requête web](.assets/schema-dns-resolution.png)
+![Schéma de résolution DNS et requête web](assets/schema-dns-resolution.png)
 
 1. Vous tapez `exemple.fr` dans le navigateur.
 2. Le **DNS** traduit ce nom en adresse **IP**.
