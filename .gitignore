@@ -1,0 +1,18 @@
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporaires et builds
+*.log
+*.tmp
+node_modules/
+dist/
+build/
+.env
