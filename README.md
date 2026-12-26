@@ -18,6 +18,10 @@
 
 ---
 
+<p align="center">
+  <img src=".assets/mon-image.jpg" alt="Description" width="600">
+</p>
+
 ## 📖 À propos
 
 **WebSupport** est un guide pédagogique, libre et en français, qui explique ce qui se passe entre le moment où l'on tape une adresse dans son navigateur et celui où la page s'affiche.
