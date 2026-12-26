@@ -8,8 +8,11 @@
 
 <br>
 
+---
+
 [![Licence : GPL v3](https://img.shields.io/badge/Licence-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
 ![Langue](https://img.shields.io/badge/Langue-Fran%C3%A7ais-informational?style=for-the-badge)
+
 ![Statut](https://img.shields.io/badge/Version-v0.1.0-success?style=for-the-badge)
 [![PRs bienvenues](https://img.shields.io/badge/PRs-bienvenues-brightgreen?style=for-the-badge)](.github/CONTRIBUTING.md)
 
@@ -19,6 +22,8 @@
 ![Serveurs](https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F_Serveurs-da3633?style=flat-square)
 
 </div>
+
+---
 
 <p align="center">
   <img src="assets/Fonctionnement.Internet.jpg" alt="Fonctionnement d'Internet" width="300">
