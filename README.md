@@ -4,8 +4,13 @@
 
 **Comprendre comment fonctionne Internet : adresses IP, DNS et serveurs.**
 
+---
+
 [![Licence : GPL v3](https://img.shields.io/badge/Licence-GPLv3-blue.svg)](LICENSE)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-informational)
+
+---
+
 ![Statut](https://img.shields.io/badge/statut-v0.1.0-green)
 [![PRs bienvenues](https://img.shields.io/badge/PRs-bienvenues-brightgreen.svg)](.github/CONTRIBUTING.md)
 
