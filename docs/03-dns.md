@@ -81,7 +81,17 @@ dig @1.1.1.1 exemple.fr       # interroger un résolveur précis
 nslookup exemple.fr           # alternative (Windows/Linux/macOS)
 ```
 
-## 9. Résumé
+
+## 9. Résolution inverse et dépannage
+
+- **Résolution inverse (PTR)** : retrouve un nom à partir d'une IP (`dig -x 203.0.113.10`). Elle sert notamment à la réputation des serveurs de mail.
+- **Enregistrement SOA** : décrit la zone (serveur principal, contact, numéro de série, délais de rafraîchissement).
+- **Fichier `hosts`** : table locale consultée avant le DNS (`/etc/hosts`).
+- **NXDOMAIN** : le nom n'existe pas. **SERVFAIL** : le résolveur n'a pas pu obtenir de réponse valide.
+- Méthode de dépannage : tester avec `dig @8.8.8.8`, comparer avec le résolveur local, puis suivre `dig +trace` pour repérer où la chaîne casse.
+- Vider les caches : `resolvectl flush-caches` (Linux), `ipconfig /flushdns` (Windows).
+
+## 10. Résumé
 
 - Le DNS convertit des noms en adresses IP.
 - Il repose sur une hiérarchie : racine, TLD, serveur autoritaire.
@@ -90,5 +100,6 @@ nslookup exemple.fr           # alternative (Windows/Linux/macOS)
 
 ## Pour aller plus loin
 
+- Voir aussi : [Internet](01-internet.md)
 - Chapitre précédent : [Adresses IP](02-adresses-ip.md)
 - Chapitre suivant : [Serveurs](04-serveurs.md)
