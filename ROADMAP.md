@@ -2,13 +2,13 @@
 
 ## v0.1 : Fondations
 - [x] Structure du dépôt
-- [ ] Rédiger le chapitre Internet
-- [ ] Rédiger le chapitre Adresses IP
+- [x] Rédiger le chapitre Internet
+- [x] Rédiger le chapitre Adresses IP
 
 ## v0.2 : DNS et serveurs
-- [ ] Rédiger le chapitre DNS (types d'enregistrements, résolution)
-- [ ] Rédiger le chapitre Serveurs
-- [ ] Ajouter des exercices avec `ping`, `dig`, `traceroute`
+- [x] Rédiger le chapitre DNS (types d'enregistrements, résolution)
+- [x] Rédiger le chapitre Serveurs
+- [x] Ajouter des exercices avec `ping`, `dig`, `traceroute`
 
 ## v0.3 : Visuels
 - [ ] Schémas dans `.assets/`
