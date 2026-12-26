@@ -19,7 +19,7 @@
 ---
 
 <p align="center">
-  <img src=".assets/Fonctionnement.Internet.jpg" alt="Description" width="600">
+  <img src="assets/Fonctionnement.Internet.jpg" alt="Fonctionnement.Internet" width="300">
 </p>
 
 ## 📖 À propos
