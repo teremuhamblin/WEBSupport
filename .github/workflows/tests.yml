@@ -1,0 +1,286 @@
+name: 🧪 Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 5 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SCRIPTS_DIR: exercices/scripts
+
+jobs:
+  # 🐚 Qualité des scripts Bash
+  shell:
+    name: 🐚 Scripts Bash
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 🔍 ShellCheck
+        uses: ludeeus/action-shellcheck@2.0.0
+        with:
+          scandir: ${{ env.SCRIPTS_DIR }}
+          severity: style
+
+      - name: ✅ Syntaxe (bash -n) et bit exécutable
+        run: |
+          shopt -s nullglob
+          scripts=("$SCRIPTS_DIR"/*.sh)
+          [ "${#scripts[@]}" -gt 0 ] || { echo "::error::Aucun script dans $SCRIPTS_DIR"; exit 1; }
+          for f in "${scripts[@]}"; do
+            bash -n "$f"
+            [ -x "$f" ] || { echo "::error file=$f::Bit exécutable manquant (chmod +x)"; exit 1; }
+            head -n 1 "$f" | grep -q '^#!/usr/bin/env bash' || { echo "::error file=$f::Shebang attendu : #!/usr/bin/env bash"; exit 1; }
+            grep -q 'set -euo pipefail' "$f" || { echo "::error file=$f::set -euo pipefail manquant"; exit 1; }
+            echo "✅ $f"
+          done
+
+  # 🧪 Tests fonctionnels hors réseau externe
+  scripts:
+    name: 🧪 Tests des scripts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 📦 Installer les outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq iputils-ping traceroute dnsutils
+
+      - name: 🛡️ Validation des arguments (injection refusée, code 2)
+        working-directory: ${{ env.SCRIPTS_DIR }}
+        run: |
+          expect_exit() {
+            local expected="$1"; shift
+            local code=0
+            "$@" >/dev/null 2>&1 || code=$?
+            if [ "$code" -ne "$expected" ]; then
+              echo "::error::Attendu $expected, obtenu $code pour : $*"
+              exit 1
+            fi
+            echo "✅ code $code : $*"
+          }
+          expect_exit 2 ./ping-diagnostic.sh 'a;b'
+          expect_exit 2 ./ping-diagnostic.sh 1.1.1.1 0
+          expect_exit 2 ./ping-diagnostic.sh 1.1.1.1 abc
+          expect_exit 2 ./ping-diagnostic.sh 1.1.1.1 101
+          expect_exit 2 ./dig-diagnostic.sh '$(id)'
+          expect_exit 2 ./traceroute-diagnostic.sh 'x y'
+
+      - name: 🏓 Ping de la boucle locale
+        working-directory: ${{ env.SCRIPTS_DIR }}
+        run: ./ping-diagnostic.sh 127.0.0.1 2 | tee /tmp/ping.out && grep -q 'Verdict' /tmp/ping.out
+
+      - name: 🛰️ Traceroute de la boucle locale
+        working-directory: ${{ env.SCRIPTS_DIR }}
+        run: ./traceroute-diagnostic.sh 127.0.0.1 | tee /tmp/tr.out && grep -q 'Sauts affichés' /tmp/tr.out
+
+      - name: 🔒 Les scripts ne modifient rien (pas de commande dangereuse)
+        run: |
+          if grep -nE '\b(rm -rf|sudo|mkfs|dd if=|chmod 777|curl[^|]*\| *(ba)?sh)\b' "$SCRIPTS_DIR"/*.sh; then
+            echo "::error::Commande interdite détectée dans un script d'exercice (lecture seule requise)"
+            exit 1
+          fi
+          echo "✅ Aucun motif dangereux détecté"
+
+  # 🌐 Tests dépendant du réseau externe (non bloquants)
+  network:
+    name: 🌐 Tests réseau (non bloquants)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 📦 Installer les outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq iputils-ping traceroute dnsutils
+
+      - name: 📒 Diagnostic DNS de example.com
+        working-directory: ${{ env.SCRIPTS_DIR }}
+        run: ./dig-diagnostic.sh example.com | tee /tmp/dig.out && grep -q 'NOERROR' /tmp/dig.out
+
+      - name: 🏓 Ping de 1.1.1.1
+        working-directory: ${{ env.SCRIPTS_DIR }}
+        run: ./ping-diagnostic.sh 1.1.1.1 3
+
+      - name: 🛰️ Traceroute vers example.com
+        working-directory: ${{ env.SCRIPTS_DIR }}
+        run: ./traceroute-diagnostic.sh example.com
+
+  # ⚙️ Configuration : YAML, workflows, JSON, formulaires d'issues
+  config:
+    name: ⚙️ Configuration
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 📋 yamllint
+        run: |
+          pip install --quiet yamllint
+          yamllint -d '{extends: relaxed, rules: {line-length: disable, truthy: {check-keys: false}}}' .
+
+      - name: 🔄 actionlint (workflows)
+        run: |
+          bash <(curl -sSfL https://raw.githubusercontent.com/rhysd/actionlint/main/scripts/download-actionlint.bash) 1.7.1
+          ./actionlint -color
+
+      - name: 🏷️ Badges JSON (schéma Shields.io endpoint)
+        run: |
+          shopt -s nullglob
+          files=(.github/badges/*.json)
+          [ "${#files[@]}" -gt 0 ] || { echo "::error::Aucun badge JSON"; exit 1; }
+          for f in "${files[@]}"; do
+            jq -e '.schemaVersion == 1 and (.label|type=="string") and (.message|type=="string") and (.color|type=="string")' "$f" >/dev/null \
+              || { echo "::error file=$f::JSON invalide pour un endpoint Shields.io"; exit 1; }
+            echo "✅ $f"
+          done
+
+      - name: 📋 Formulaires d'issues (structure et identifiants uniques)
+        run: |
+          python3 - <<'PY'
+          import glob, sys, yaml
+          erreurs = []
+          for f in sorted(glob.glob(".github/ISSUE_TEMPLATE/*.yml")):
+              d = yaml.safe_load(open(f, encoding="utf-8"))
+              if f.endswith("config.yml"):
+                  if "blank_issues_enabled" not in d:
+                      erreurs.append(f"{f}: blank_issues_enabled manquant")
+                  continue
+              for cle in ("name", "description", "body"):
+                  if cle not in d:
+                      erreurs.append(f"{f}: clé '{cle}' manquante")
+              ids = [b.get("id") for b in d.get("body", []) if b.get("type") != "markdown" and b.get("id")]
+              if len(ids) != len(set(ids)):
+                  erreurs.append(f"{f}: identifiants dupliqués")
+              if not any(b.get("validations", {}).get("required") or b.get("type") == "checkboxes" for b in d.get("body", [])):
+                  erreurs.append(f"{f}: aucun champ obligatoire")
+              print("✅", f)
+          for e in erreurs:
+              print("::error::" + e)
+          sys.exit(1 if erreurs else 0)
+          PY
+
+  # 🗂️ Structure du dépôt et cohérence
+  structure:
+    name: 🗂️ Structure du dépôt
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 📁 Fichiers obligatoires
+        run: |
+          required=(
+            README.md LICENSE CHANGELOG.md ROADMAP.md .gitignore .markdownlint.json
+            docs/README.md docs/01-internet.md docs/02-adresses-ip.md docs/03-dns.md docs/04-serveurs.md
+            assets/README.md
+            exercices/README.md exercices/01-ping.md exercices/02-dig.md exercices/03-traceroute.md
+            .github/CONTRIBUTING.md .github/CODE_OF_CONDUCT.md .github/PULL_REQUEST_TEMPLATE.md
+            .github/ISSUE_TEMPLATE/config.yml
+            .github/badges/docs-coverage.json .github/badges/exercises-coverage.json
+            .pre-commit-config.yaml
+          )
+          missing=0
+          for f in "${required[@]}"; do
+            if [ -e "$f" ]; then echo "✅ $f"; else echo "::error::Fichier manquant : $f"; missing=1; fi
+          done
+          exit "$missing"
+
+      - name: 🖼️ Images référencées par le README
+        run: |
+          missing=0
+          while IFS= read -r img; do
+            [ -e "$img" ] || { echo "::error file=README.md::Image introuvable : $img"; missing=1; }
+          done < <(grep -oE '(src="|\]\()assets/[^")]+' README.md | sed -E 's/^(src="|\]\()//' | sort -u)
+          exit "$missing"
+
+      - name: 🔗 Placeholders restants (avertissement)
+        run: |
+          if grep -rn --include='*.md' --include='*.yml' '<votre-utilisateur>' . ; then
+            echo "::warning::Des placeholders <votre-utilisateur> subsistent (voir issue de synchronisation)"
+          else
+            echo "✅ Aucun placeholder"
+          fi
+
+      - name: 🔢 Cohérence des numéros de chapitres
+        run: |
+          count=$(find docs -maxdepth 1 -name '[0-9][0-9]-*.md' | wc -l)
+          echo "Chapitres trouvés : $count"
+          [ "$count" -ge 4 ] || { echo "::error::Moins de 4 chapitres dans docs/"; exit 1; }
+
+  # 📊 Validation des diagrammes Mermaid
+  mermaid:
+    name: 📊 Diagrammes Mermaid
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 📤 Extraire les blocs Mermaid
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          out = pathlib.Path("/tmp/mermaid"); out.mkdir(exist_ok=True)
+          n = 0
+          for md in pathlib.Path(".").rglob("*.md"):
+              if "node_modules" in md.parts:
+                  continue
+              for bloc in re.findall(r"```mermaid\n(.*?)```", md.read_text(encoding="utf-8"), re.S):
+                  n += 1
+                  (out / f"{n:03d}.mmd").write_text(bloc, encoding="utf-8")
+                  print(f"{n:03d} <- {md}")
+          print(f"{n} diagramme(s) extrait(s)")
+          PY
+
+      - name: 🎨 Rendre chaque diagramme
+        run: |
+          shopt -s nullglob
+          files=(/tmp/mermaid/*.mmd)
+          [ "${#files[@]}" -gt 0 ] || { echo "Aucun diagramme."; exit 0; }
+          npm install --silent -g @mermaid-js/mermaid-cli@11
+          echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer.json
+          fail=0
+          for f in "${files[@]}"; do
+            if mmdc -q -p /tmp/puppeteer.json -i "$f" -o "${f%.mmd}.svg"; then
+              echo "✅ $f"
+            else
+              echo "::error::Diagramme invalide : $f"; fail=1
+            fi
+          done
+          exit "$fail"
+
+  # 🏁 Verrou unique pour la protection de branche
+  tests-ok:
+    name: 🏁 Tous les tests
+    if: always()
+    needs: [shell, scripts, config, structure, mermaid]
+    runs-on: ubuntu-latest
+    steps:
+      - name: 🧮 Bilan
+        env:
+          RESULTATS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "Résultats : $RESULTATS"
+          for r in $RESULTATS; do
+            [ "$r" = "success" ] || { echo "::error::Au moins un job a échoué ou été annulé"; exit 1; }
+          done
+          echo "🟢 Tous les tests sont passés"
