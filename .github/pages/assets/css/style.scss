@@ -1,0 +1,130 @@
+---
+---
+// Variables Cayman : à définir AVANT l'import
+$header-bg-color: #1f6feb;
+$header-bg-color-secondary: #8250df;
+$header-heading-color: #ffffff;
+$section-headings-color: #0b3d91;
+$body-text-color: #24292f;
+$body-link-color: #0969da;
+$blockquote-text-color: #57606a;
+$code-bg-color: #f6f8fa;
+$code-text-color: #cf222e;
+$border-color: #d0d7de;
+$table-border-color: #d0d7de;
+$hr-border-color: #d0d7de;
+
+@import "{{ site.theme }}";
+
+// Palette des 4 thèmes
+:root {
+  --c-internet: #1f6feb;
+  --c-ip: #2da44e;
+  --c-dns: #f0883e;
+  --c-serveurs: #da3633;
+  --radius: 10px;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.page-header {
+  background-image: linear-gradient(135deg, #1f6feb 0%, #8250df 100%);
+  padding: 3rem 1rem;
+}
+
+.main-content {
+  max-width: 62rem;
+  padding: 2.5rem 1.25rem;
+
+  h1 {
+    border-bottom: 3px solid var(--c-internet);
+    padding-bottom: .3em;
+  }
+  h2 {
+    border-left: 6px solid var(--c-ip);
+    padding-left: .6em;
+    margin-top: 2.2em;
+  }
+  h3 {
+    border-left: 4px solid var(--c-dns);
+    padding-left: .5em;
+  }
+  h4 {
+    color: var(--c-serveurs);
+  }
+
+  a { text-decoration: none; border-bottom: 1px dotted currentColor; }
+  a:hover { border-bottom-style: solid; }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+  }
+
+  blockquote {
+    border-left: 5px solid var(--c-internet);
+    background: #f0f6ff;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: .6em 1em;
+    margin: 1.2em 0;
+  }
+
+  table {
+    display: table;
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #d0d7de;
+    border-radius: var(--radius);
+    overflow: hidden;
+    th {
+      background: #eaf2ff;
+      color: #0b3d91;
+      text-transform: none;
+    }
+    th, td { padding: .6em .9em; }
+    tr:nth-child(even) td { background: #f8fafc; }
+  }
+
+  pre, code { border-radius: 8px; }
+  pre { border: 1px solid #d0d7de; padding: 1em; }
+  code { padding: .15em .4em; }
+  pre code { padding: 0; }
+
+  details {
+    border: 1px solid #d0d7de;
+    border-radius: var(--radius);
+    padding: .6em 1em;
+    margin: 1em 0;
+    summary { cursor: pointer; font-weight: 600; }
+  }
+
+  hr { border: 0; height: 2px; background: linear-gradient(90deg, var(--c-internet), var(--c-ip), var(--c-dns), var(--c-serveurs)); }
+}
+
+.site-footer { border-top: 1px solid #d0d7de; }
+
+// Mode sombre automatique
+@media (prefers-color-scheme: dark) {
+  body, .main-content { background: #0d1117; color: #e6edf3; }
+  .main-content {
+    h1, h2, h3 { color: #79c0ff; }
+    a { color: #58a6ff; }
+    blockquote { background: #161b22; color: #9da7b3; }
+    table { border-color: #30363d; th { background: #161b22; color: #79c0ff; } tr:nth-child(even) td { background: #11161d; } }
+    pre, code { background: #161b22; color: #ffa198; border-color: #30363d; }
+    details { border-color: #30363d; }
+  }
+  .site-footer { border-color: #30363d; }
+}
+
+// Impression propre
+@media print {
+  .page-header, .site-footer { display: none; }
+  .main-content { max-width: 100%; }
+}
