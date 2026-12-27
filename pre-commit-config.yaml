@@ -1,0 +1,56 @@
+# 🪝 Configuration pre-commit pour WebSupport
+# Installation : pip install pre-commit && pre-commit install
+# Exécution manuelle : pre-commit run --all-files
+# Mise à jour des versions : pre-commit autoupdate
+
+minimum_pre_commit_version: "3.0.0"
+
+default_language_version:
+  python: python3
+
+ci:
+  autofix_commit_msg: "ci: corrections automatiques pre-commit"
+  autoupdate_commit_msg: "ci: mise à jour des hooks pre-commit"
+
+repos:
+  # 🧹 Qualité Markdown (règles dans .markdownlint.json)
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.13.0
+    hooks:
+      - id: markdownlint-cli2
+        name: 🧹 markdownlint
+        args: ["--fix"]
+
+  # 🪝 Hygiène générale des fichiers
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: end-of-file-fixer
+        name: 📄 fin de fichier
+      - id: trailing-whitespace
+        name: ✂️ espaces en fin de ligne
+        args: ["--markdown-linebreak-ext=md"]
+      - id: mixed-line-ending
+        name: ↩️ fins de ligne cohérentes
+        args: ["--fix=lf"]
+      - id: check-merge-conflict
+        name: ⚔️ marqueurs de conflit
+      - id: check-yaml
+        name: 📋 validité YAML
+      - id: check-json
+        name: 📋 validité JSON
+        files: ^\.github/badges/.*\.json$
+      - id: check-added-large-files
+        name: 📦 fichiers volumineux
+        args: ["--maxkb=1024"]
+      - id: check-case-conflict
+        name: 🔠 conflits de casse
+      - id: detect-private-key
+        name: 🔐 clés privées
+
+  # ⚙️ Validation des workflows GitHub Actions
+  - repo: https://github.com/rhysd/actionlint
+    rev: v1.7.1
+    hooks:
+      - id: actionlint
+        name: ⚙️ actionlint
