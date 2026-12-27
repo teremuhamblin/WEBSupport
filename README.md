@@ -83,7 +83,8 @@
 - [🧪 Laboratoire de commandes](#-laboratoire-de-commandes)
 - [🚀 Démarrer](#-démarrer)
 - [🗂️ Structure du dépôt](#️-structure-du-dépôt)
-- [🧭 Feuille de route](#-feuille-de-route)
+- [🧭 Feuille de route](#-feuille-de-route)|
+- 🧪 [`exercices/`](exercices/README.md) | Exercices pratiques : ping, dig, traceroute |
 - [🤝 Contribuer](#-contribuer)
 - [👩‍💻 Espace développeurs](#-espace-développeurs)
 - [📊 Tableau de bord du projet](#-tableau-de-bord-du-projet)
