@@ -21,8 +21,8 @@
 <!-- 🟠 Intégration continue et couverture -->
 [![Markdown Lint](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebSupport/markdown-lint.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Lint&color=orange)](https://github.com/teremuhamblin/WebSupport/actions/workflows/markdown-lint.yml)
 [![Liens](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebSupport/link-check.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Liens&color=orange)](https://github.com/teremuhamblin/WebSupport/actions/workflows/link-check.yml)
-[![Docs coverage](https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fraw.githubusercontent.com%2F<votre-utilisateur>%2FWebSupport%2Fmain%2F.github%2Fbadges%2Fdocs-coverage.json)](ROADMAP.md)
-[![Exercices](https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fraw.githubusercontent.com%2F<votre-utilisateur>%2FWebSupport%2Fmain%2F.github%2Fbadges%2Fexercises-coverage.json)](ROADMAP.md)
+[![Docs coverage](https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fraw.githubusercontent.com%2Fteremuhamblin%2FWebSupport%2Fmain%2F.github%2Fbadges%2Fdocs-coverage.json)](ROADMAP.md)
+[![Exercices](https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fraw.githubusercontent.com%2Fteremuhamblin%2FWebSupport%2Fmain%2F.github%2Fbadges%2Fexercises-coverage.json)](ROADMAP.md)
 
 ---
 
@@ -36,9 +36,9 @@
 ---
 
 <!-- 🟠 Communauté -->
-[![Stars](https://img.shields.io/github/stars/teremuhamblun/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Stars)](https://github.com/<votre-utilisateur>/WebSupport/stargazers)
-[![Forks](https://img.shields.io/github/forks/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Forks)](https://github.com/<votre-utilisateur>/WebSupport/network/members)
-[![Watchers](https://img.shields.io/github/watchers/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Watchers)](https://github.com/<votre-utilisateur>/WebSupport/watchers)
+[![Stars](https://img.shields.io/github/stars/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Stars)](https://github.com/teremuhamblin/WebSupport/stargazers)
+[![Forks](https://img.shields.io/github/forks/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Forks)](https://github.com/teremuhamblin/WebSupport/network/members)
+[![Watchers](https://img.shields.io/github/watchers/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Watchers)](https://github.com/teremuhamblin/WebSupport/watchers)
 
 ---
 
