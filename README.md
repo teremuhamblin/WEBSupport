@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # 🌐 WebSupport
@@ -9,37 +11,46 @@
 <br>
 
 <!-- 🟠 Identité du projet -->
-[![Licence](https://img.shields.io/github/license/<votre-utilisateur>/WebSupport?style=for-the-badge&logo=gnu&logoColor=white&color=orange&label=Licence)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/<votre-utilisateur>/WebSupport?style=for-the-badge&logo=github&logoColor=white&color=orange&label=Release&include_prereleases)](https://github.com/<votre-utilisateur>/WebSupport/releases)
+[![Licence](https://img.shields.io/github/license/teremuhamblin/WebSupport?style=for-the-badge&logo=gnu&logoColor=white&color=orange&label=Licence)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/teremuhamblin/WebSupport?style=for-the-badge&logo=github&logoColor=white&color=orange&label=Release&include_prereleases)](https://github.com/teremuhamblin/WebSupport/releases)
 ![Langue](https://img.shields.io/badge/🇫🇷_Langue-Français-orange?style=for-the-badge)
 [![PRs bienvenues](https://img.shields.io/badge/🤝_PRs-bienvenues-orange?style=for-the-badge)](.github/CONTRIBUTING.md)
 
+---
+
 <!-- 🟠 Intégration continue et couverture -->
-[![Markdown Lint](https://img.shields.io/github/actions/workflow/status/<votre-utilisateur>/WebSupport/markdown-lint.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Lint&color=orange)](https://github.com/<votre-utilisateur>/WebSupport/actions/workflows/markdown-lint.yml)
-[![Liens](https://img.shields.io/github/actions/workflow/status/<votre-utilisateur>/WebSupport/link-check.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Liens&color=orange)](https://github.com/<votre-utilisateur>/WebSupport/actions/workflows/link-check.yml)
+[![Markdown Lint](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebSupport/markdown-lint.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Lint&color=orange)](https://github.com/teremuhamblin/WebSupport/actions/workflows/markdown-lint.yml)
+[![Liens](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebSupport/link-check.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Liens&color=orange)](https://github.com/teremuhamblin/WebSupport/actions/workflows/link-check.yml)
 [![Docs coverage](https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fraw.githubusercontent.com%2F<votre-utilisateur>%2FWebSupport%2Fmain%2F.github%2Fbadges%2Fdocs-coverage.json)](ROADMAP.md)
 [![Exercices](https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fraw.githubusercontent.com%2F<votre-utilisateur>%2FWebSupport%2Fmain%2F.github%2Fbadges%2Fexercises-coverage.json)](ROADMAP.md)
 
+---
+
 <!-- 🟠 Activité du dépôt -->
-![Dernier commit](https://img.shields.io/github/last-commit/<votre-utilisateur>/WebSupport?style=flat-square&logo=git&logoColor=white&color=orange&label=Dernier%20commit)
-![Activité](https://img.shields.io/github/commit-activity/m/<votre-utilisateur>/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Commits%2Fmois)
-![Issues ouvertes](https://img.shields.io/github/issues/<votre-utilisateur>/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Issues)
-![PR ouvertes](https://img.shields.io/github/issues-pr/<votre-utilisateur>/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Pull%20requests)
-![Contributeurs](https://img.shields.io/github/contributors/<votre-utilisateur>/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Contributeurs)
-![Taille](https://img.shields.io/github/repo-size/<votre-utilisateur>/WebSupport?style=flat-square&logo=files&logoColor=white&color=orange&label=Taille)
+![Dernier commit](https://img.shields.io/github/last-commit/teremuhamblin/WebSupport?style=flat-square&logo=git&logoColor=white&color=orange&label=Dernier%20commit)
+![Activité](https://img.shields.io/github/commit-activity/m/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Commits%2Fmois)
+![PR ouvertes](https://img.shields.io/github/issues-pr/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Pull%20requests)
+![Contributeurs](https://img.shields.io/github/contributors/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Contributeurs)
+![Taille](https://img.shields.io/github/repo-size/teremuhamblin/WebSupport?style=flat-square&logo=files&logoColor=white&color=orange&label=Taille)
+
+---
 
 <!-- 🟠 Communauté -->
-[![Stars](https://img.shields.io/github/stars/<votre-utilisateur>/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Stars)](https://github.com/<votre-utilisateur>/WebSupport/stargazers)
-[![Forks](https://img.shields.io/github/forks/<votre-utilisateur>/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Forks)](https://github.com/<votre-utilisateur>/WebSupport/network/members)
-[![Watchers](https://img.shields.io/github/watchers/<votre-utilisateur>/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Watchers)](https://github.com/<votre-utilisateur>/WebSupport/watchers)
+[![Stars](https://img.shields.io/github/stars/teremuhamblun/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Stars)](https://github.com/<votre-utilisateur>/WebSupport/stargazers)
+[![Forks](https://img.shields.io/github/forks/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Forks)](https://github.com/<votre-utilisateur>/WebSupport/network/members)
+[![Watchers](https://img.shields.io/github/watchers/teremuhamblin/WebSupport?style=flat-square&logo=github&logoColor=white&color=orange&label=Watchers)](https://github.com/<votre-utilisateur>/WebSupport/watchers)
 
-<!-- Domaines -->
+---
+
+<!-- 🟠 Domaines -->
 ![Internet](https://img.shields.io/badge/%F0%9F%8C%90_Internet-1f6feb?style=flat-square)
 ![IP](https://img.shields.io/badge/%F0%9F%93%8D_Adresses_IP-2da44e?style=flat-square)
 ![DNS](https://img.shields.io/badge/%F0%9F%93%92_DNS-f0883e?style=flat-square)
 ![Serveurs](https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F_Serveurs-da3633?style=flat-square)
 
 </div>
+
+---
 
 <p align="center">
   <img src="assets/Fonctionnement.Internet.jpg" alt="Fonctionnement d'Internet" width="300">
@@ -74,6 +85,7 @@
 - [🗂️ Structure du dépôt](#️-structure-du-dépôt)
 - [🧭 Feuille de route](#-feuille-de-route)
 - [🤝 Contribuer](#-contribuer)
+- [👩‍💻 Espace développeurs](#-espace-développeurs)
 - [📊 Tableau de bord du projet](#-tableau-de-bord-du-projet)
 - [📄 Licence](#-licence)
 
@@ -441,6 +453,136 @@ gitGraph
 4. 🔀 Ouvrez une Pull Request.
 
 Toutes les règles sont dans le [guide de contribution](.github/CONTRIBUTING.md).
+
+---
+
+---
+
+## 👩‍💻 Espace développeurs &nbsp; ![dev](https://img.shields.io/badge/👩‍💻_ESPACE_DÉVELOPPEURS-orange?style=for-the-badge)
+
+![Workflow](https://img.shields.io/badge/Workflow-Fork%20→%20PR-orange?style=flat-square)
+![Commits](https://img.shields.io/badge/Commits-Conventional_Commits-orange?style=flat-square)
+![Qualité](https://img.shields.io/badge/Qualité-markdownlint%20•%20lychee-orange?style=flat-square)
+![Scripts](https://img.shields.io/badge/Scripts-Bash%20•%20Python-orange?style=flat-square)
+
+Cette section s'adresse aux personnes qui souhaitent contribuer techniquement : outillage, automatisation, scripts d'exercices et diagrammes.
+
+### 🎯 Domaines de contribution
+
+| Domaine | Exemples de tâches | Labels GitHub |
+|---|---|---|
+| 📝 **Contenu technique** | Corriger une inexactitude, ajouter une RFC de référence | `docs` `content` |
+| 🧪 **Exercices** | Scripts de diagnostic (`ping`, `dig`, `curl`), scénarios de panne | `exercise` `good first issue` |
+| 📊 **Diagrammes** | Schémas Mermaid, illustrations des couches TCP/IP et du NAT | `diagram` |
+| ⚙️ **Automatisation** | Workflows GitHub Actions, calcul des badges de couverture | `ci` `automation` |
+| 🌍 **Traduction** | Version anglaise prévue en v1.0 | `i18n` |
+
+### 🛠️ Environnement de développement
+
+```bash
+# 1. Forker puis cloner
+git clone https://github.com/<votre-utilisateur>/WebSupport.git
+cd WebSupport
+
+# 2. Installer les outils de contrôle qualité
+npm install -g markdownlint-cli2      # lint Markdown
+cargo install lychee                  # vérification des liens (ou : brew install lychee)
+pip install pre-commit                # hooks Git
+
+# 3. Activer les hooks locaux
+pre-commit install
+```
+
+| Outil | Usage | Commande |
+|---|---|---|
+| 🧹 `markdownlint-cli2` | Style et cohérence du Markdown | `markdownlint-cli2 "**/*.md"` |
+| 🔗 `lychee` | Détection des liens morts | `lychee --no-progress "**/*.md"` |
+| 🪝 `pre-commit` | Contrôles automatiques avant chaque commit | `pre-commit run --all-files` |
+| 📊 Mermaid Live Editor | Prévisualiser les diagrammes | [mermaid.live](https://mermaid.live) |
+
+**Exemple de `.pre-commit-config.yaml`** :
+
+```yaml
+repos:
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.13.0
+    hooks:
+      - id: markdownlint-cli2
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-merge-conflict
+```
+
+### 🔄 Cycle de contribution
+
+```mermaid
+flowchart LR
+    I["🐛 Issue"] --> F["🍴 Fork"]
+    F --> BR["🌿 Branche"]
+    BR --> DEV["✍️ Développement"]
+    DEV --> QA["🧹 Lint + liens"]
+    QA --> PR["🔀 Pull Request"]
+    PR --> REV["👀 Revue"]
+    REV -->|✅ Approuvée| M["🚀 Merge"]
+    REV -->|🔁 Changements| DEV
+    style QA fill:#f0883e22,stroke:#f0883e
+    style PR fill:#f0883e22,stroke:#f0883e
+```
+
+### 🌿 Conventions de branches et de commits
+
+| Type | Préfixe de branche | Préfixe de commit | Exemple |
+|---|---|---|---|
+| 📝 Documentation | `docs/` | `docs:` | `docs: précise le rôle du TTL` |
+| ✨ Nouveauté | `feat/` | `feat:` | `feat: ajoute le lab dig +trace` |
+| 🐛 Correction | `fix/` | `fix:` | `fix: corrige le masque /30` |
+| ⚙️ CI / outillage | `ci/` | `ci:` | `ci: planifie la vérification des liens` |
+| ♻️ Refactorisation | `refactor/` | `refactor:` | `refactor: réorganise docs/03-dns.md` |
+
+Les messages suivent la convention [Conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/) : `type(portée): description à l'impératif`.
+
+### 🧪 Standards pour les scripts d'exercices
+
+- 🐚 Bash : `#!/usr/bin/env bash`, `set -euo pipefail`, validation avec `shellcheck`.
+- 🐍 Python : version 3.10 ou supérieure, bibliothèque standard en priorité, style `ruff` ou `black`.
+- 🔒 Aucun script ne doit modifier le système ni envoyer de données personnelles. Seules les commandes de lecture et de diagnostic sont acceptées.
+- 🌍 Les cibles de test utilisent des domaines et adresses réservés à la documentation : `exemple.fr`, `example.com`, `203.0.113.0/24`, `2001:db8::/32`.
+- 📖 Chaque exercice indique le résultat attendu, un exemple de sortie et l'interprétation à en faire.
+
+### ✅ Checklist de Pull Request
+
+- [ ] La branche est à jour avec `main` et suit la convention de nommage.
+- [ ] Les commits respectent Conventional Commits.
+- [ ] `markdownlint-cli2` et `lychee` passent sans erreur.
+- [ ] Les diagrammes Mermaid s'affichent correctement sur GitHub.
+- [ ] Les affirmations techniques sont sourcées (RFC, documentation officielle).
+- [ ] `CHANGELOG.md` est mis à jour si le changement est visible par les lecteurs.
+- [ ] Les fichiers `.github/badges/*.json` sont ajustés si la couverture change.
+
+### 🔍 Processus de revue
+
+| Étape | Délai visé | Responsable |
+|:---:|:---:|---|
+| 🆕 Premier retour | 3 à 5 jours | Mainteneur |
+| 🔁 Itérations | Selon disponibilité | Auteur et relecteur |
+| 🚀 Fusion | Après approbation et CI verte | Mainteneur |
+
+Les PR sont fusionnées en **squash** pour garder un historique linéaire et lisible.
+
+### 🛡️ Sécurité et conduite
+
+- 🔐 Signalez toute vulnérabilité, y compris dans un exemple de configuration, via une issue privée ou un [Security Advisory](https://docs.github.com/fr/code-security/security-advisories) GitHub.
+- 🤝 Les échanges respectent le [Code de conduite](.github/CODE_OF_CONDUCT.md).
+- 📜 En contribuant, vous acceptez que votre travail soit publié sous licence **GPL v3.0**.
+
+### 🏆 Contributeurs
+
+[![Contributeurs](https://contrib.rocks/image?repo=<votre-utilisateur>/WebSupport)](https://github.com/<votre-utilisateur>/WebSupport/graphs/contributors)
+
+> 💡 **Premier pas :** repérez une issue étiquetée [`good first issue`](https://github.com/<votre-utilisateur>/WebSupport/labels/good%20first%20issue), commentez pour la réserver, puis suivez le cycle ci-dessus.
 
 ---
 
