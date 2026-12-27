@@ -109,7 +109,7 @@ Version centrée sur la **pratique** : trois fiches d'exercices, des scripts de 
 
 ---
 
-## 🌱 [0.1.0] - AAAA-MM-JJ
+## 🌱 [0.1.0] - 2026-12-25
 
 ![Type](https://img.shields.io/badge/Type-Fondations-orange?style=flat-square)
 
