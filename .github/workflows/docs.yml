@@ -1,0 +1,83 @@
+name: 📚 Publier la documentation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "assets/**"
+      - "README.md"
+      - "CHANGELOG.md"
+      - "ROADMAP.md"
+      - "LICENSE"
+      - ".github/CONTRIBUTING.md"
+      - ".github/pages/**"
+      - ".github/workflows/docs.yml"
+  pull_request:
+    paths:
+      - "docs/**"
+      - "assets/**"
+      - "README.md"
+      - ".github/pages/**"
+      - ".github/workflows/docs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: 🏗️ Construire le site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Configurer GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Préparer les sources du site
+        run: |
+          mkdir -p site/.github
+          cp -r docs assets site/
+          cp README.md CHANGELOG.md ROADMAP.md LICENSE site/
+          cp .github/CONTRIBUTING.md site/.github/
+          cp .github/pages/_config.yml site/_config.yml
+          mkdir -p site/assets/css
+          cp .github/pages/assets/css/style.scss site/assets/css/style.scss
+
+      - name: Construire avec Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./site
+          destination: ./_site
+
+      - name: Publier l'artefact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./_site
+
+  deploy:
+    name: 🚀 Déployer sur GitHub Pages
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Déployer
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,38 @@
+name: 🚀 Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write   # nécessaire uniquement pour créer la release
+
+jobs:
+  release:
+    name: Publier la release
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Construire l'archive
+        run: |
+          VERSION="${GITHUB_REF_NAME}"
+          git archive --format=zip --prefix="WebSupport-${VERSION}/" \
+            -o "WebSupport-${VERSION}.zip" "${GITHUB_REF_NAME}"
+          sha256sum "WebSupport-${VERSION}.zip" > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Créer la release GitHub
+        uses: softprops/action-gh-release@v3
+        with:
+          name: "🌐 WebSupport ${{ github.ref_name }}"
+          generate_release_notes: true
+          make_latest: true
+          fail_on_unmatched_files: true
+          files: |
+            WebSupport-${{ github.ref_name }}.zip
+            SHA256SUMS.txt

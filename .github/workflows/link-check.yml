@@ -1,15 +1,36 @@
-name: Link Check
+name: 🔗 Link Check
+
 on:
   push:
+    branches: [main]
+    paths: ["**/*.md", ".github/lychee.toml", ".github/workflows/link-check.yml"]
   pull_request:
+    paths: ["**/*.md", ".github/lychee.toml", ".github/workflows/link-check.yml"]
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "0 6 * * 1"   # chaque lundi à 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   links:
+    name: Vérifier les liens et images
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: lycheeverse/lychee-action@v1
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v5
         with:
-          args: --no-progress "**/*.md"
+          persist-credentials: false
+
+      - name: Vérifier les liens
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config .github/lychee.toml --no-progress "./**/*.md"
+          format: markdown
           fail: true
