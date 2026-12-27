@@ -1,0 +1,116 @@
+name: "🐛 Erreur de contenu technique"
+description: "Signaler une inexactitude, une coquille, un lien mort ou une information obsolète dans un chapitre ou une fiche."
+title: "🐛 [Contenu] : "
+labels: ["docs", "content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🐛 Erreur de contenu
+        Merci de contribuer à la **rigueur technique** du guide. Avant de continuer :
+        - 🔎 vérifiez qu'aucune issue ouverte ne décrit déjà ce problème ;
+        - 📚 vérifiez la dernière version de la branche `main`.
+
+  - type: dropdown
+    id: domaine
+    attributes:
+      label: "🧭 Domaine concerné"
+      description: "Quel chapitre ou quelle zone du dépôt est concerné ?"
+      options:
+        - "🔵 Chapitre 01 : Internet"
+        - "🟢 Chapitre 02 : Adresses IP"
+        - "🟠 Chapitre 03 : DNS"
+        - "🔴 Chapitre 04 : Serveurs"
+        - "🧪 Exercices (fiches ou scripts)"
+        - "📘 README / ROADMAP / CHANGELOG"
+        - "🖼️ Schémas et images"
+        - "Autre"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type-erreur
+    attributes:
+      label: "🏷️ Nature du problème"
+      options:
+        - "❌ Information technique inexacte"
+        - "⚠️ Information obsolète ou incomplète"
+        - "🔗 Lien mort ou incorrect"
+        - "✍️ Coquille, grammaire ou formulation"
+        - "📊 Diagramme Mermaid ou image incorrect"
+        - "🧮 Valeur ou calcul erroné (CIDR, TTL, MTU...)"
+        - "♿ Accessibilité (texte alternatif, contraste)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: gravite
+    attributes:
+      label: "🚦 Gravité estimée"
+      description: "Impact pédagogique de l'erreur."
+      options:
+        - "🟢 Mineure (cosmétique)"
+        - "🟠 Moyenne (peut induire en confusion)"
+        - "🔴 Majeure (enseigne une information fausse)"
+    validations:
+      required: true
+
+  - type: input
+    id: emplacement
+    attributes:
+      label: "📍 Emplacement"
+      description: "Fichier, section et si possible lien permanent vers la ligne."
+      placeholder: "docs/03-dns.md, section « Cache et TTL », ligne 42"
+    validations:
+      required: true
+
+  - type: textarea
+    id: constat
+    attributes:
+      label: "🔍 Ce qui est écrit actuellement"
+      description: "Copiez le passage concerné."
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: "✅ Ce qui devrait être écrit"
+      description: "Proposez la correction attendue."
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: "📚 Sources et références"
+      description: "RFC, documentation officielle, page de manuel (`man`), mesure reproductible."
+      placeholder: |
+        - RFC 1035 section 3.2.1
+        - `man dig`
+    validations:
+      required: false
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "🧪 Commande de vérification (optionnel)"
+      description: "Commande et sortie qui démontrent l'erreur."
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: verifications
+    attributes:
+      label: "✅ Vérifications"
+      options:
+        - label: "J'ai cherché dans les issues existantes (ouvertes et fermées)."
+          required: true
+        - label: "J'ai consulté la version actuelle sur la branche `main`."
+          required: true
+        - label: "J'ai respecté le [code de conduite](https://github.com/teremuhamblin/WebSupport/blob/main/.github/CODE_OF_CONDUCT.md)."
+          required: true
+        - label: "Je suis prêt·e à proposer une pull request pour corriger ce problème."
+          required: false

@@ -1,0 +1,15 @@
+# Configuration du sélecteur d'issues WebSupport
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Poser une question ou discuter
+    url: https://github.com/teremuhamblin/WebSupport/discussions
+    about: Questions générales, idées ouvertes et entraide (Discussions à activer dans les paramètres du dépôt).
+  - name: 🔐 Signaler une faille ou un contenu dangereux
+    url: https://github.com/teremuhamblin/WebSupport/security/advisories/new
+    about: Signalement confidentiel (vulnérabilité, exemple de configuration risqué, comportement inacceptable).
+  - name: 🤝 Lire le guide de contribution
+    url: https://github.com/teremuhamblin/WebSupport/blob/main/.github/CONTRIBUTING.md
+    about: Workflow Git, conventions de commits, checklist de pull request.
+  - name: 📜 Lire le code de conduite
+    url: https://github.com/teremuhamblin/WebSupport/blob/main/.github/CODE_OF_CONDUCT.md
+    about: Règles de la communauté et procédure de signalement.

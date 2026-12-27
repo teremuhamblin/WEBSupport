@@ -1,0 +1,97 @@
+name: "💡 Amélioration, schéma ou automatisation"
+description: "Proposer un schéma, une entrée de glossaire, une traduction, une amélioration CI/CD ou de l'outillage."
+title: "💡 [Amélioration] : "
+labels: ["enhancement", "diagram", "ci", "automation", "i18n"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 💡 Proposition d'amélioration
+        Décrivez le **besoin** avant la solution. Les propositions alignées avec la [feuille de route](https://github.com/teremuhamblin/WebSupport/blob/main/ROADMAP.md) sont traitées en priorité.
+
+  - type: dropdown
+    id: categorie
+    attributes:
+      label: "🗂️ Catégorie"
+      multiple: true
+      options:
+        - "📐 Schéma ou diagramme Mermaid"
+        - "📖 Glossaire"
+        - "🌍 Traduction (i18n)"
+        - "⚙️ Workflow GitHub Actions / CI"
+        - "🪝 Outillage (pre-commit, lint, lychee)"
+        - "🌐 Site GitHub Pages (Jekyll / SCSS)"
+        - "🏷️ Badges et couverture"
+        - "📚 Nouveau chapitre ou section"
+        - "♿ Accessibilité"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: jalon
+    attributes:
+      label: "🧭 Jalon visé"
+      options:
+        - "v0.3.0 : Schémas et glossaire"
+        - "v1.0.0 : Version de référence"
+        - "Après v1.0"
+        - "Je ne sais pas"
+    validations:
+      required: true
+
+  - type: textarea
+    id: probleme
+    attributes:
+      label: "🎯 Problème ou besoin"
+      description: "Quel manque ou quelle friction voyez-vous ?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "🛠️ Solution proposée"
+      description: "Approche technique, fichiers concernés, maquette ou esquisse Mermaid."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "🔀 Alternatives envisagées"
+    validations:
+      required: false
+
+  - type: textarea
+    id: criteres
+    attributes:
+      label: "✅ Critères d'acceptation"
+      description: "Liste de cases à cocher vérifiables."
+      value: |
+        - [ ] Le contenu s'affiche correctement sur GitHub
+        - [ ] `markdownlint-cli2` et `lychee` passent sans erreur
+        - [ ] Le CHANGELOG est mis à jour
+    validations:
+      required: true
+
+  - type: dropdown
+    id: effort
+    attributes:
+      label: "⏱️ Effort estimé"
+      options:
+        - "🟢 Petit (moins d'une heure)"
+        - "🟠 Moyen (une demi-journée)"
+        - "🔴 Grand (plusieurs jours)"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: verifications
+    attributes:
+      label: "✅ Vérifications"
+      options:
+        - label: "J'ai vérifié qu'une proposition équivalente n'existe pas déjà."
+          required: true
+        - label: "J'ai consulté la feuille de route."
+          required: true
+        - label: "Je peux contribuer à la réalisation."

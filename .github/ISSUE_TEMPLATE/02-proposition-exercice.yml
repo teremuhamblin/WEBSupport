@@ -1,0 +1,126 @@
+name: "🧪 Proposition d'exercice pratique"
+description: "Proposer un nouvel exercice, une nouvelle fiche ou l'amélioration d'un script de diagnostic."
+title: "🧪 [Exercice] : "
+labels: ["exercise", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🧪 Nouvel exercice
+        Les exercices de WebSupport sont **en lecture seule**, reproductibles et testés sur des cibles de documentation (`example.com`, `1.1.1.1`, `203.0.113.0/24`, `2001:db8::/32`).
+
+  - type: dropdown
+    id: portee
+    attributes:
+      label: "🎯 Type de proposition"
+      options:
+        - "➕ Nouvel exercice dans une fiche existante (ping, dig, traceroute)"
+        - "📋 Nouvelle fiche (curl, nc, ip, openssl...)"
+        - "🤖 Nouveau script de diagnostic"
+        - "🔧 Amélioration d'un exercice ou d'un script existant"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: outil
+    attributes:
+      label: "🧰 Outil principal"
+      options:
+        - "ping"
+        - "dig"
+        - "traceroute / mtr"
+        - "curl"
+        - "nc (netcat)"
+        - "ip / ss"
+        - "openssl s_client"
+        - "Autre"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: chapitre
+    attributes:
+      label: "📚 Chapitre rattaché"
+      options:
+        - "🔵 01 : Internet"
+        - "🟢 02 : Adresses IP"
+        - "🟠 03 : DNS"
+        - "🔴 04 : Serveurs"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: niveau
+    attributes:
+      label: "📶 Niveau visé"
+      options:
+        - "1 : Débutant"
+        - "2 : Intermédiaire"
+        - "3 : Avancé"
+    validations:
+      required: true
+
+  - type: input
+    id: titre-exercice
+    attributes:
+      label: "🏷️ Titre de l'exercice"
+      placeholder: "Mesurer le temps de handshake TLS avec curl -w"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objectif
+    attributes:
+      label: "🎯 Objectif pédagogique"
+      description: "Ce que la personne saura faire ou comprendre après l'exercice."
+    validations:
+      required: true
+
+  - type: textarea
+    id: commandes
+    attributes:
+      label: "💻 Commandes proposées"
+      description: "Commandes exactes, avec options expliquées."
+      render: shell
+      placeholder: "curl -o /dev/null -s -w '%{time_appconnect}\n' https://example.com"
+    validations:
+      required: true
+
+  - type: textarea
+    id: resultat
+    attributes:
+      label: "📊 Résultat attendu et interprétation"
+      description: "Exemple de sortie (marqué illustratif) et lecture."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: plateformes
+    attributes:
+      label: "🖥️ Plateformes testées"
+      options:
+        - label: "🐧 Linux"
+        - label: "🍎 macOS"
+        - label: "🪟 Windows (natif ou WSL)"
+
+  - type: checkboxes
+    id: securite
+    attributes:
+      label: "🛡️ Règles de sécurité des exercices"
+      options:
+        - label: "Les commandes sont en lecture seule et ne modifient pas le système."
+          required: true
+        - label: "Les cibles sont des domaines ou adresses réservés à la documentation, ou des services publics de test."
+          required: true
+        - label: "Aucune commande ne scanne ou n'attaque un tiers (pas de balayage de ports de masse, pas de boucle agressive)."
+          required: true
+        - label: "Les commandes nécessitant `sudo` sont signalées explicitement."
+          required: true
+
+  - type: checkboxes
+    id: engagement
+    attributes:
+      label: "🙋 Contribution"
+      options:
+        - label: "Je souhaite rédiger cet exercice via une pull request."
+        - label: "Je souhaite que quelqu'un d'autre le rédige."
