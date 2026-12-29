@@ -2,7 +2,7 @@
 
 # 🧪 Exercices pratiques
 
-![Version](https://img.shields.io/badge/🏷️_Version-v0.2.0-orange?style=for-the-badge)
+![Version](https://img.shields.io/badge/🏷️_Version-v0.2.1-orange?style=for-the-badge)
 ![Fiches](https://img.shields.io/badge/📋_Fiches-3-orange?style=flat-square)
 ![Outils](https://img.shields.io/badge/🧰_Outils-ping%20•%20dig%20•%20traceroute-orange?style=flat-square)
 ![Niveau](https://img.shields.io/badge/🎯_Niveau-Débutant→Intermédiaire-orange?style=flat-square)

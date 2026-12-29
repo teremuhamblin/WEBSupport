@@ -3,9 +3,9 @@
 # 🧭 Feuille de route
 
 ![Format](https://img.shields.io/badge/📐_Format-Roadmap_par_jalons-orange?style=for-the-badge)
-![Version](https://img.shields.io/badge/🚀_Version_actuelle-v0.2.0-orange?style=for-the-badge)
+![Version](https://img.shields.io/badge/🚀_Version_actuelle-v0.2.1-orange?style=for-the-badge)
 ![Prochaine](https://img.shields.io/badge/🎯_Prochaine_étape-v0.3.0-orange?style=flat-square)
-![Mise à jour](https://img.shields.io/badge/📅_Mise_à_jour-2026--12--27-orange?style=flat-square)
+![Mise à jour](https://img.shields.io/badge/📅_Mise_à_jour-2026--12--29-orange?style=flat-square)
 
 **Vision : un guide complet, rigoureux et pratique pour comprendre Internet, une couche à la fois.**
 
@@ -34,6 +34,7 @@ Cette feuille de route est indicative et évolue avec la communauté. Les sugges
 |:---:|---|:---:|:---:|
 | `v0.1.0` | 🌱 Fondations et 4 chapitres | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) | 100 % |
 | `v0.2.0` | 🧪 Exercices pratiques | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) | 100 % |
+| `v0.2.1` | 🛠️ Fiabilisation (CI, liens, gouvernance) | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) | 100 % |
 | `v0.3.0` | 🖼️ Schémas et glossaire | ![next](https://img.shields.io/badge/🎯_Prochaine_étape-orange?style=flat-square) | 0 % |
 | `v1.0.0` | 🔭 Relecture, HTTPS/TLS, CDN, pare-feu, traduction | ![plan](https://img.shields.io/badge/🕒_Planifié-8b949e?style=flat-square) | 0 % |
 

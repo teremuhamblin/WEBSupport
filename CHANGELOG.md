@@ -4,7 +4,7 @@
 
 ![Format](https://img.shields.io/badge/📐_Format-Keep_a_Changelog-orange?style=for-the-badge)
 ![SemVer](https://img.shields.io/badge/🏷️_Versionnage-SemVer_2.0.0-orange?style=for-the-badge)
-![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v0.2.0-orange?style=flat-square)
+![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v0.2.1-orange?style=flat-square)
 ![Langue](https://img.shields.io/badge/🇫🇷_Langue-Français-orange?style=flat-square)
 
 **Historique des changements notables de WebSupport.**
@@ -25,6 +25,7 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 <summary><b>📑 Sommaire des versions</b></summary>
 
 - [🔜 Non publié](#-non-publié)
+- [🛠️ 0.2.1](#️-021---2026-12-29)
 - [🚀 0.2.0](#-020---2026-12-27)
 - [🌱 0.1.0](#-010---aaaa-mm-jj)
 
@@ -34,13 +35,36 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 
 ## 🔜 Non publié
 
-### 🐛 À corriger (issue de synchronisation)
+_Rien pour le moment._
 
-- 🔗 Remplacer les derniers `<votre-utilisateur>` du README (démarrage, espace développeurs, tableau de bord, pied de page) par `teremuhamblin`.
-- 🗂️ Aligner la section « Structure du dépôt » du README sur `structure.md` (4 workflows, `pages/`, `dependabot.yml`, `lychee.toml`, `.markdownlint.json`, `.gitignore`, `exercices/`).
-- 🖼️ Renommer `Fonctionnement.Internet.jpg` en `fonctionnement-internet.jpg` et mettre à jour les références.
-- 🧹 Supprimer le double séparateur `---` avant « Espace développeurs ».
-- 📅 Recaler les dates du diagramme de Gantt de la feuille de route.
+---
+
+## 🛠️ [0.2.1] - 2026-12-29
+
+![Type](https://img.shields.io/badge/Type-Correctif-2da44e?style=flat-square)
+![Thème](https://img.shields.io/badge/Thème-Fiabilisation-orange?style=flat-square)
+
+Version de **fiabilisation** : correction de tout ce qui empêchait la CI
+d'être verte et alignement de la gouvernance.
+
+### 🐛 Corrigé
+
+- 🪝 `pre-commit-config.yaml` renommé en **`.pre-commit-config.yaml`** : le badge du README et le job « Structure » pointaient vers un fichier inexistant.
+- 🔗 11 liens internes cassés dans `docs/STRUCTURE.md` (chemins relatifs depuis `docs/`).
+- 🔐 Bit exécutable restauré sur les trois scripts de `exercices/scripts/` (requis par les tests).
+- ✍️ Placeholder `<votre-utilisateur>` remplacé par `teremuhamblin` dans le guide de contribution.
+- 🔤 Caractère d'encodage cassé dans un titre du README.
+
+### ✨ Ajouté
+
+- 🛡️ `.github/SECURITY.md` (signalement privé des vulnérabilités) et `.github/CODEOWNERS`.
+- 🎨 `.editorconfig` et `.gitattributes` pour un style cohérent.
+- 📚 `docs/README.md` refondu au style du projet : badges, parcours de lecture, exercices associés.
+
+### 🔄 Modifié
+
+- ⚙️ Workflows : `actions/checkout@v7` partout (fin des avertissements Node 20), `actions/setup-node@v6`, Ubuntu uniquement.
+- 🧭 README et feuille de route alignés sur la v0.2.1.
 
 ---
 
@@ -133,7 +157,8 @@ Première version : les fondations du guide.
 
 ## 🔗 Liens de comparaison
 
-[Non publié]: https://github.com/teremuhamblin/WebSupport/compare/v0.2.0...HEAD
+[Non publié]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/teremuhamblin/WebSupport/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/teremuhamblin/WebSupport/releases/tag/v0.1.0
 

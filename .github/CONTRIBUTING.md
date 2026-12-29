@@ -49,7 +49,7 @@ Avant d'ouvrir une issue, vérifiez qu'elle n'existe pas déjà. Indiquez :
 1. 🍴 **Forkez** le dépôt.
 2. 📥 Clonez votre fork :
    ```bash
-   git clone https://github.com/<votre-utilisateur>/WebSupport.git
+   git clone https://github.com/teremuhamblin/WebSupport.git
    cd WebSupport
    ```
 3. 🌿 Créez une branche descriptive :

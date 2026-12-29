@@ -80,9 +80,9 @@ pie showData
 | Fichier | Rôle | Statut |
 |---|---|:---:|
 | 📘 [`README.md`](README.md) | Présentation, navigation et tableau de bord | ![ok](https://img.shields.io/badge/✅_Essentiel-orange?style=flat-square) |
-| 📜 [`LICENSE`](LICENSE) | Licence GNU GPL v3.0 | ![ok](https://img.shields.io/badge/✅_Essentiel-orange?style=flat-square) |
-| 📝 [`CHANGELOG.md`](CHANGELOG.md) | Historique des versions publiées | ![ok](https://img.shields.io/badge/📝_Suivi-orange?style=flat-square) |
-| 🧭 [`ROADMAP.md`](ROADMAP.md) | Objectifs par version | ![ok](https://img.shields.io/badge/🧭_Suivi-orange?style=flat-square) |
+| 📜 [`LICENSE`](../LICENSE) | Licence GNU GPL v3.0 | ![ok](https://img.shields.io/badge/✅_Essentiel-orange?style=flat-square) |
+| 📝 [`CHANGELOG.md`](../CHANGELOG.md) | Historique des versions publiées | ![ok](https://img.shields.io/badge/📝_Suivi-orange?style=flat-square) |
+| 🧭 [`ROADMAP.md`](../ROADMAP.md) | Objectifs par version | ![ok](https://img.shields.io/badge/🧭_Suivi-orange?style=flat-square) |
 | 🧹 `.markdownlint.json` | Règles appliquées par `markdownlint-cli2` | ![cfg](https://img.shields.io/badge/⚙️_Config-orange?style=flat-square) |
 | 🙈 `.gitignore` | Exclusion des fichiers temporaires et locaux | ![cfg](https://img.shields.io/badge/⚙️_Config-orange?style=flat-square) |
 
@@ -92,11 +92,11 @@ pie showData
 
 | Fichier | Thème | Couches | Lien |
 |---|---|:---:|:---:|
-| 📋 `README.md` | Index et parcours de lecture | n/a | [Ouvrir](docs/README.md) |
-| 🔵 `01-internet.md` | Réseaux, paquets, TCP/IP, routage | L1 → L4 | [Ouvrir](docs/01-internet.md) |
-| 🟢 `02-adresses-ip.md` | IPv4, IPv6, CIDR, DHCP, NAT | L3 | [Ouvrir](docs/02-adresses-ip.md) |
-| 🟠 `03-dns.md` | Hiérarchie, enregistrements, DNSSEC | L7 | [Ouvrir](docs/03-dns.md) |
-| 🔴 `04-serveurs.md` | Ports, HTTPS, proxys, CDN | L4 → L7 | [Ouvrir](docs/04-serveurs.md) |
+| 📋 `README.md` | Index et parcours de lecture | n/a | [Ouvrir](README.md) |
+| 🔵 `01-internet.md` | Réseaux, paquets, TCP/IP, routage | L1 → L4 | [Ouvrir](01-internet.md) |
+| 🟢 `02-adresses-ip.md` | IPv4, IPv6, CIDR, DHCP, NAT | L3 | [Ouvrir](02-adresses-ip.md) |
+| 🟠 `03-dns.md` | Hiérarchie, enregistrements, DNSSEC | L7 | [Ouvrir](03-dns.md) |
+| 🔴 `04-serveurs.md` | Ports, HTTPS, proxys, CDN | L4 → L7 | [Ouvrir](04-serveurs.md) |
 
 > 📌 Les fichiers `.gitkeep` conservent dans Git les dossiers vides ou en construction. Ils peuvent être supprimés dès qu'un dossier contient d'autres fichiers.
 
@@ -159,7 +159,7 @@ Ces fichiers suivent le schéma `schemaVersion: 1` de l'[endpoint Shields.io](ht
 
 | Fichier | Rôle |
 |---|---|
-| 🤝 [`CONTRIBUTING.md`](.github/CONTRIBUTING.md) | Règles de contribution, workflow Git et checklist de PR |
+| 🤝 [`CONTRIBUTING.md`](../.github/CONTRIBUTING.md) | Règles de contribution, workflow Git et checklist de PR |
 | 🤖 `dependabot.yml` | Met à jour automatiquement les actions GitHub utilisées par les workflows |
 | 🔗 `lychee.toml` | Exclusions, délais d'attente et en-têtes pour le contrôle des liens |
 
