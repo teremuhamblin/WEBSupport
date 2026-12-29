@@ -80,6 +80,7 @@ jobs:
           expect_exit 2 ./ping-diagnostic.sh 1.1.1.1 0
           expect_exit 2 ./ping-diagnostic.sh 1.1.1.1 abc
           expect_exit 2 ./ping-diagnostic.sh 1.1.1.1 101
+          # shellcheck disable=SC2016 # injection volontaire, doit être refusée
           expect_exit 2 ./dig-diagnostic.sh '$(id)'
           expect_exit 2 ./traceroute-diagnostic.sh 'x y'
 
