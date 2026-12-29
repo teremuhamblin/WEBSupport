@@ -1,6 +1,7 @@
 [![🔗 Link Check](https://github.com/teremuhamblin/WEBSupport/actions/workflows/link-check.yml/badge.svg)](https://github.com/teremuhamblin/WEBSupport/actions/workflows/link-check.yml)
 [![🚀 Release](https://github.com/teremuhamblin/WEBSupport/actions/workflows/release.yml/badge.svg)](https://github.com/teremuhamblin/WEBSupport/actions/workflows/release.yml)
 [![🧪 Tests](https://github.com/teremuhamblin/WEBSupport/actions/workflows/tests.yml/badge.svg)](https://github.com/teremuhamblin/WEBSupport/actions/workflows/tests.yml)
+[![📝 Markdown Lint](https://github.com/teremuhamblin/WEBSupport/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/teremuhamblin/WEBSupport/actions/workflows/markdown-lint.yml)
 
 <div align="center">
 
