@@ -27,7 +27,7 @@ echo
 
 SAUTS="$(echo "$SORTIE" | grep -Ec '^ *[0-9]+ ' || true)"
 MUETS="$(echo "$SORTIE" | grep -Ec '^ *[0-9]+ +\*' || true)"
-DERNIER="$(echo "$SORTIE" | grep -E '^ *[0-9]+ ' | tail -n 1 || true)"
+DERNIER="$(printf '%s\n' "$SORTIE" | awk '/^ *[0-9]+ /{ligne=$0} END{print ligne}')"
 
 echo "🔢 Sauts affichés : $SAUTS"
 echo "🔇 Sauts muets    : $MUETS"

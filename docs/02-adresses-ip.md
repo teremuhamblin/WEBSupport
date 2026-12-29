@@ -78,6 +78,7 @@ curl ifconfig.me        # votre IP publique vue d'Internet
 ping 127.0.0.1          # tester la pile réseau locale
 ping6 2001:4860:4860::8888
 whois 203.0.113.10      # propriétaire du bloc
+
 ```
 
 ## 10. Résumé

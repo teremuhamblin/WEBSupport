@@ -33,6 +33,7 @@ flowchart LR
     style D fill:#f0883e22,stroke:#f0883e
     style P fill:#f0883e22,stroke:#f0883e
     style T fill:#f0883e22,stroke:#f0883e
+
 ```
 
 ## 🧰 Prérequis
@@ -65,6 +66,7 @@ Chaque fiche a son script de diagnostic dans [`scripts/`](scripts/). Ils sont é
 ```bash
 chmod +x exercices/scripts/*.sh
 ./exercices/scripts/ping-diagnostic.sh 1.1.1.1 4
+
 ```
 
 ## 📈 Suivi de la couverture

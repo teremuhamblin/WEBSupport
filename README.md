@@ -5,7 +5,7 @@
 
 # 🌐 WebSupport
 
-### 🔵 Internet &nbsp;•&nbsp; 🟢 Adresses IP &nbsp;•&nbsp; 🟠 DNS &nbsp;•&nbsp; 🔴 Serveurs
+**🔵 Internet &nbsp;•&nbsp; 🟢 Adresses IP &nbsp;•&nbsp; 🟠 DNS &nbsp;•&nbsp; 🔴 Serveurs**
 
 **Le guide libre, rigoureux et pédagogique pour comprendre la chaîne complète d'une requête web : de la saisie d'un nom de domaine au rendu de la page.**
 
@@ -142,6 +142,7 @@ flowchart LR
     style NOMMAGE fill:#f0883e22,stroke:#f0883e
     style TRANSPORT fill:#1f6feb22,stroke:#1f6feb
     style SERVICE fill:#da363322,stroke:#da3633
+
 ```
 
 ### 🧱 Correspondance des couches
@@ -184,6 +185,7 @@ sequenceDiagram
     N->>S: Connexion TCP + TLS (port 443)
     N->>S: GET / (HTTP)
     S-->>N: 200 OK + page HTML
+
 ```
 
 > ⏱️ **Latence totale ≈ DNS + TCP + TLS + TTFB + rendu.** Chaque étape ajoute un aller-retour (RTT) que le chapitre correspondant apprend à mesurer et à réduire.
@@ -274,6 +276,7 @@ flowchart TD
     AUTH --> ANS["✅ 203.0.113.10"]
     style R fill:#f0883e22,stroke:#f0883e
     style AUTH fill:#f0883e22,stroke:#f0883e
+
 ```
 
 ### 📋 Enregistrements essentiels
@@ -328,6 +331,7 @@ flowchart LR
     W2 --> DB
     style CDN fill:#da363322,stroke:#da3633
     style LB fill:#da363322,stroke:#da3633
+
 ```
 
 ### 📡 Codes HTTP
@@ -364,6 +368,7 @@ Aperçu rapide par thème. Les exercices guidés et corrigés sont dans la secti
 curl -o /dev/null -s -w \
 "DNS: %{time_namelookup}s\nTCP: %{time_connect}s\nTLS: %{time_appconnect}s\nTTFB: %{time_starttransfer}s\nTotal: %{time_total}s\n" \
 https://exemple.fr
+
 ```
 
 ---
@@ -394,6 +399,7 @@ flowchart LR
     style D fill:#f0883e22,stroke:#f0883e
     style P fill:#f0883e22,stroke:#f0883e
     style T fill:#f0883e22,stroke:#f0883e
+
 ```
 
 Chaque fiche propose un script de diagnostic dans [`exercices/scripts/`](exercices/scripts/) :
@@ -403,6 +409,7 @@ chmod +x exercices/scripts/*.sh
 ./exercices/scripts/ping-diagnostic.sh 1.1.1.1 4
 ./exercices/scripts/dig-diagnostic.sh example.com
 ./exercices/scripts/traceroute-diagnostic.sh example.com
+
 ```
 
 > 🛡️ Les exercices sont en **lecture seule** et utilisent des cibles de documentation (`example.com`, `1.1.1.1`, `203.0.113.0/24`).
@@ -414,6 +421,7 @@ chmod +x exercices/scripts/*.sh
 ```bash
 git clone https://github.com/teremuhamblin/WebSupport.git
 cd WebSupport
+
 ```
 
 | Prérequis | Détail |
@@ -461,6 +469,7 @@ WebSupport/
     ├── 🏷️ badges/                    # Couverture docs et exercices (JSON)
     ├── 🌐 pages/                     # Site GitHub Pages (Jekyll + SCSS)
     └── 🔄 workflows/                 # tests, markdown-lint, link-check, docs, release
+
 ```
 
 | Zone | Dossier | Fichiers | Rôle |
@@ -479,6 +488,7 @@ pie showData
     "🖼️ assets" : 4
     "🧪 exercices" : 7
     "⚙️ .github" : 20
+
 ```
 
 ---
@@ -508,6 +518,7 @@ flowchart LR
     M --> V["🏷️ Tag vX.Y.Z → 🚀 Release"]
     G -->|❌ Non| X["🔧 Correction requise"]
     style G fill:#f0883e22,stroke:#f0883e
+
 ```
 
 ---
@@ -529,6 +540,7 @@ timeline
     v0.2.0 : 🧪 Fiches ping, dig, traceroute : 🤖 Scripts : 📜 Code de conduite
     v0.3.0 : 📐 Schémas : 📖 Glossaire : 🧪 curl et nc
     v1.0.0 : 🔐 HTTPS et TLS : 🌍 CDN et pare-feu : 🇬🇧 Anglais
+
 ```
 
 Détails dans [`ROADMAP.md`](ROADMAP.md). Historique des changements dans [`CHANGELOG.md`](CHANGELOG.md).
@@ -547,6 +559,7 @@ gitGraph
     commit id: "✅ relecture"
     checkout main
     merge docs/ma-modification id: "🔀 Pull Request"
+
 ```
 
 1. 🐛 Ouvrez une [issue](https://github.com/teremuhamblin/WebSupport/issues/new/choose) avec le formulaire adapté.
@@ -600,6 +613,7 @@ sudo apt install shellcheck           # lint des scripts (ou : brew install shel
 # 3. Activer les hooks locaux
 pre-commit install
 pre-commit run --all-files
+
 ```
 
 | Outil | Usage | Commande |
@@ -624,6 +638,7 @@ flowchart LR
     REV -->|🔁 Changements| DEV
     style QA fill:#f0883e22,stroke:#f0883e
     style PR fill:#f0883e22,stroke:#f0883e
+
 ```
 
 ### 🌿 Conventions de branches et de commits

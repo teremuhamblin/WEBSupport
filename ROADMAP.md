@@ -54,6 +54,7 @@ timeline
     v1.0.0 : 🔐 HTTPS et TLS
            : 🌍 CDN et pare-feu
            : 🇬🇧 Traduction anglaise
+
 ```
 
 ---

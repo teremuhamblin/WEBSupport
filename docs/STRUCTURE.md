@@ -53,6 +53,7 @@ WebSupport/
         ├── 🧹 markdown-lint.yml    # Qualité Markdown
         ├── 🚀 release.yml          # Publication des versions
         └── 📌 .gitkeep
+
 ```
 
 ### 📊 Vue d'ensemble
@@ -71,6 +72,7 @@ pie showData
     "📚 docs" : 6
     "🖼️ assets" : 4
     "⚙️ .github" : 13
+
 ```
 
 ---
@@ -137,6 +139,7 @@ flowchart LR
     style G fill:#f0883e22,stroke:#f0883e
     style D fill:#f0883e22,stroke:#f0883e
     style R fill:#f0883e22,stroke:#f0883e
+
 ```
 
 #### 🏷️ Badges dynamiques : `badges/`

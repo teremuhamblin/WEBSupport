@@ -16,6 +16,7 @@ www.exemple.fr.
  │    │     └──── TLD (domaine de premier niveau) : .fr
  │    └────────── domaine : exemple
  └─────────────── sous-domaine : www
+
 ```
 
 ## 3. Les acteurs
@@ -41,6 +42,7 @@ www.exemple.fr.
 Navigateur ─▶ Résolveur ─▶ Racine
                        ─▶ TLD (.fr)
                        ─▶ Serveur autoritaire ─▶ 93.184.216.34
+
 ```
 
 ## 5. Les types d'enregistrements
@@ -79,6 +81,7 @@ dig exemple.fr MX +short      # serveurs mail
 dig +trace exemple.fr         # suit racine -> TLD -> autoritaire
 dig @1.1.1.1 exemple.fr       # interroger un résolveur précis
 nslookup exemple.fr           # alternative (Windows/Linux/macOS)
+
 ```
 
 

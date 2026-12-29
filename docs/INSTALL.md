@@ -34,18 +34,21 @@ Lire le guide ne demande **rien**. Les dépendances ne servent qu'à deux usages
 ```bash
 sudo apt update
 sudo apt install -y git iputils-ping traceroute dnsutils curl netcat-openbsd mtr-tiny whois
+
 ```
 
 #### 🎩 Fedora / RHEL
 
 ```bash
 sudo dnf install -y git iputils traceroute bind-utils curl nmap-ncat mtr whois
+
 ```
 
 #### 🏹 Arch Linux
 
 ```bash
 sudo pacman -S --needed git iputils traceroute bind curl openbsd-netcat mtr whois
+
 ```
 
 #### 🍎 macOS
@@ -54,6 +57,7 @@ sudo pacman -S --needed git iputils traceroute bind curl openbsd-netcat mtr whoi
 
 ```bash
 brew install mtr
+
 ```
 
 #### 🪟 Windows
@@ -62,6 +66,7 @@ Le plus simple est d'utiliser **WSL**, qui permet d'exécuter toutes les command
 
 ```powershell
 wsl --install -d Ubuntu
+
 ```
 
 Puis suivez la section Debian / Ubuntu dans le terminal Ubuntu. En natif, utilisez `tracert` et `nslookup` à la place de `traceroute` et `dig` : les exercices sont écrits pour Linux, macOS et WSL.
@@ -89,6 +94,7 @@ pipx ensurepath
 pipx install pre-commit
 sudo npm install -g markdownlint-cli2
 cargo install lychee          # nécessite Rust : https://rustup.rs
+
 ```
 
 > 💡 Si la version de Node.js fournie par votre distribution est inférieure à 18, installez la version 20 LTS avec [nvm](https://github.com/nvm-sh/nvm).
@@ -98,6 +104,7 @@ cargo install lychee          # nécessite Rust : https://rustup.rs
 ```bash
 brew install node python shellcheck lychee jq yamllint actionlint pre-commit gh
 npm install -g markdownlint-cli2
+
 ```
 
 #### 🎩 Fedora / 🏹 Arch
@@ -112,6 +119,7 @@ sudo pacman -S --needed nodejs npm python-pipx shellcheck jq yamllint
 pipx install pre-commit
 sudo npm install -g markdownlint-cli2
 cargo install lychee
+
 ```
 
 #### ⚙️ actionlint (Linux)
@@ -119,6 +127,7 @@ cargo install lychee
 ```bash
 bash <(curl -sSfL https://raw.githubusercontent.com/rhysd/actionlint/main/scripts/download-actionlint.bash) 1.7.1
 sudo mv actionlint /usr/local/bin/
+
 ```
 
 ### 🪝 Activer les hooks Git
@@ -128,6 +137,7 @@ Après l'installation, activez les contrôles automatiques avant chaque commit :
 ```bash
 pre-commit install
 pre-commit run --all-files
+
 ```
 
 ### ✅ Vérifier votre installation
@@ -144,6 +154,7 @@ echo "💻 Outils de développement (optionnels)"
 for cmd in node npm python3 pre-commit markdownlint-cli2 shellcheck lychee yamllint actionlint jq gh mtr; do
   if command -v "$cmd" >/dev/null 2>&1; then echo "  ✅ $cmd"; else echo "  ➖ $cmd non installé"; fi
 done
+
 ```
 
 ### 🚑 Dépannage

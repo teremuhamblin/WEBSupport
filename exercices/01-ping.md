@@ -26,6 +26,7 @@
 
 ```bash
 ping -c 4 1.1.1.1
+
 ```
 
 Windows : `ping -n 4 1.1.1.1`
@@ -38,6 +39,7 @@ Exemple de sortie (illustratif) :
 ...
 4 packets transmitted, 4 received, 0% packet loss
 rtt min/avg/max/mdev = 11.9/12.2/12.6/0.3 ms
+
 ```
 
 **Questions**
@@ -50,6 +52,7 @@ rtt min/avg/max/mdev = 11.9/12.2/12.6/0.3 ms
 
 ```bash
 ping -c 20 1.1.1.1
+
 ```
 
 **À faire :** relevez `min`, `avg`, `max` et `mdev` (écart-type, c'est-à-dire la gigue).
@@ -64,6 +67,7 @@ ping -c 20 1.1.1.1
 ```bash
 ping -c 2 1.1.1.1
 ping -c 2 example.com
+
 ```
 
 **Questions**
@@ -83,6 +87,7 @@ ping -c 1 -t 1 1.1.1.1
 ping -c 1 -m 1 1.1.1.1
 # Windows
 ping -n 1 -i 1 1.1.1.1
+
 ```
 
 **Résultat attendu :** `Time to live exceeded`, envoyé par le **premier routeur** (souvent votre box).
@@ -104,6 +109,7 @@ ping -c 2 -M do -s 1473 1.1.1.1
 ping -c 2 -D -s 1472 1.1.1.1
 # Windows
 ping -n 2 -f -l 1472 1.1.1.1
+
 ```
 
 **Résultat attendu :** 1472 passe, 1473 échoue (`message too long` ou `needs to be fragmented`).
@@ -118,6 +124,7 @@ ping -n 2 -f -l 1472 1.1.1.1
 ```bash
 ping -6 -c 4 2606:4700:4700::1111
 # macOS : ping6 -c 4 2606:4700:4700::1111
+
 ```
 
 **Questions**
@@ -156,6 +163,7 @@ ping -6 -c 4 2606:4700:4700::1111
 
 ```bash
 ./exercices/scripts/ping-diagnostic.sh 1.1.1.1 10
+
 ```
 
 ➡️ Suite : [📒 Fiche 2 : dig](02-dig.md)

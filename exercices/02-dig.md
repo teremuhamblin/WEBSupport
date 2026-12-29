@@ -21,6 +21,7 @@
 
 ```text
 dig [@résolveur] nom [type] [options]
+
 ```
 
 ---
@@ -29,6 +30,7 @@ dig [@résolveur] nom [type] [options]
 
 ```bash
 dig example.com A +short
+
 ```
 
 **Question :** quelle adresse IPv4 obtenez-vous ? Est-elle identique à celle de vos camarades ou d'un autre réseau ?
@@ -37,6 +39,7 @@ dig example.com A +short
 
 ```bash
 dig example.com A
+
 ```
 
 Exemple de structure (illustratif) :
@@ -53,6 +56,7 @@ example.com.     3600    IN  A   203.0.113.10
 
 ;; Query time: 18 msec
 ;; SERVER: 192.168.1.1#53(192.168.1.1)
+
 ```
 
 **Questions**
@@ -70,6 +74,7 @@ dig example.com MX +short
 dig example.com NS +short
 dig example.com TXT +short
 dig example.com SOA +short
+
 ```
 
 **Questions**
@@ -85,6 +90,7 @@ dig example.com SOA +short
 dig @1.1.1.1 example.com A +noall +answer +stats
 dig @9.9.9.9 example.com A +noall +answer +stats
 dig @8.8.8.8 example.com A +noall +answer +stats
+
 ```
 
 **Questions**
@@ -99,6 +105,7 @@ dig @8.8.8.8 example.com A +noall +answer +stats
 dig @1.1.1.1 example.com A +noall +answer
 sleep 10
 dig @1.1.1.1 example.com A +noall +answer
+
 ```
 
 **Résultat attendu :** le TTL de la deuxième réponse est **plus petit** d'environ 10 secondes, car la réponse vient du cache du résolveur.
@@ -113,6 +120,7 @@ dig @1.1.1.1 example.com A +noall +answer
 
 ```bash
 dig +trace example.com
+
 ```
 
 **Résultat attendu :** la racine (`.`), puis les serveurs du TLD (`.com`), puis les serveurs autoritaires du domaine, puis la réponse finale.
@@ -127,6 +135,7 @@ dig +trace example.com
 
 ```bash
 dig -x 1.1.1.1 +short
+
 ```
 
 **Question :** quel nom est associé à cette IP ? (Enregistrement `PTR`.)
@@ -135,6 +144,7 @@ dig -x 1.1.1.1 +short
 
 ```bash
 dig nexiste-pas.example.com A
+
 ```
 
 **Résultat attendu :** `status: NXDOMAIN`, aucune section ANSWER.
@@ -148,6 +158,7 @@ dig nexiste-pas.example.com A
 
 ```bash
 dig @1.1.1.1 example.com A +dnssec +multi
+
 ```
 
 **À repérer :** le flag `ad` (Authenticated Data) dans les flags et la présence d'enregistrements `RRSIG`.
@@ -193,6 +204,7 @@ dig @1.1.1.1 example.com A +dnssec +multi
 
 ```bash
 ./exercices/scripts/dig-diagnostic.sh example.com
+
 ```
 
 ➡️ Suite : [🛰️ Fiche 3 : traceroute](03-traceroute.md)

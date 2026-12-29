@@ -30,6 +30,7 @@
 
 ```bash
 traceroute -n example.com
+
 ```
 
 Windows : `tracert -d example.com`
@@ -41,6 +42,7 @@ Exemple de sortie (illustratif) :
  2  10.20.0.1       8.4 ms   8.1 ms   8.3 ms
  3  * * *
  4  203.0.113.1    14.9 ms  15.2 ms  14.8 ms
+
 ```
 
 **Questions**
@@ -53,6 +55,7 @@ Exemple de sortie (illustratif) :
 
 ```bash
 traceroute -n -m 15 -q 1 -w 2 example.com
+
 ```
 
 | Option | Rôle |
@@ -80,6 +83,7 @@ Par défaut, Linux envoie de l'UDP. Un pare-feu peut bloquer UDP mais laisser pa
 ```bash
 sudo traceroute -n -I example.com
 sudo traceroute -n -T -p 443 example.com
+
 ```
 
 **Questions**
@@ -92,6 +96,7 @@ sudo traceroute -n -T -p 443 example.com
 ```bash
 traceroute -n 1.1.1.1
 traceroute -n example.com
+
 ```
 
 **Questions**
@@ -105,6 +110,7 @@ Choisissez trois adresses publiques de votre trace et résolvez leur nom inverse
 
 ```bash
 dig -x <IP-du-saut> +short
+
 ```
 
 **À faire :** repérez dans les noms le FAI, la ville ou un opérateur de transit.
@@ -113,6 +119,7 @@ dig -x <IP-du-saut> +short
 
 ```bash
 mtr -rwzc 10 example.com
+
 ```
 
 `-z` affiche le numéro de système autonome (AS) de chaque saut : vous voyez les frontières entre réseaux (concept de [BGP](../docs/01-internet.md)).
@@ -157,6 +164,7 @@ mtr -rwzc 10 example.com
 
 ```bash
 ./exercices/scripts/traceroute-diagnostic.sh example.com
+
 ```
 
 ⬅️ Retour : [🧪 Index des exercices](README.md)

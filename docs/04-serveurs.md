@@ -80,6 +80,7 @@ openssl s_client -connect exemple.fr:443 -servername exemple.fr
 nc -zv exemple.fr 443                # le port est-il ouvert ?
 ss -tlnp                             # services à l'écoute sur votre machine
 python3 -m http.server 8000          # mini serveur web local
+
 ```
 
 ## 10. Résumé

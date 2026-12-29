@@ -66,6 +66,7 @@ ping -c 4 1.1.1.1          # joignabilité et latence
 traceroute exemple.fr      # routeurs traversés (tracert sous Windows)
 mtr exemple.fr             # ping + traceroute en continu
 curl -v https://exemple.fr # voir la connexion, TLS et HTTP
+
 ```
 
 ## 9. Résumé
