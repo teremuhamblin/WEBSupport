@@ -25,9 +25,9 @@ SORTIE="$("${OUTIL[@]}" "$CIBLE" 2>&1 || true)"
 echo "$SORTIE"
 echo
 
-SAUTS="$(echo "$SORTIE" | grep -Ec '^ *[0-9]+ ')"
-MUETS="$(echo "$SORTIE" | grep -Ec '^ *[0-9]+ +\*')"
-DERNIER="$(echo "$SORTIE" | grep -E '^ *[0-9]+ ' | tail -n 1)"
+SAUTS="$(echo "$SORTIE" | grep -Ec '^ *[0-9]+ ' || true)"
+MUETS="$(echo "$SORTIE" | grep -Ec '^ *[0-9]+ +\*' || true)"
+DERNIER="$(echo "$SORTIE" | grep -E '^ *[0-9]+ ' | tail -n 1 || true)"
 
 echo "🔢 Sauts affichés : $SAUTS"
 echo "🔇 Sauts muets    : $MUETS"

@@ -42,7 +42,7 @@ Les débutants sont les bienvenus : poser une question simple n'est jamais un pr
 WebSupport enseigne le fonctionnement d'Internet. Les exercices doivent rester **légaux, non intrusifs et pédagogiques** :
 
 | ✅ Autorisé | ❌ Interdit |
-|---|---|
+| --- | --- |
 | Tester ses propres machines et réseaux | Scanner ou attaquer des systèmes sans autorisation |
 | Utiliser des domaines et IP de documentation (`exemple.fr`, `203.0.113.0/24`) | Cibler des services tiers avec des outils de diagnostic en masse |
 | Commandes de lecture et de diagnostic | Scripts modifiant ou dégradant un système |
@@ -55,8 +55,8 @@ Ce code s'applique dans tous les espaces du projet : issues, pull requests, comm
 
 Si vous êtes témoin ou victime d'un comportement inacceptable, contactez l'équipe de modération :
 
-- 📧 Par e-mail : **<adresse-de-contact>**
-- 🔐 Ou via un [Security Advisory](https://docs.github.com/fr/code-security/security-advisories) / une issue privée GitHub si l'option est activée.
+- 🔐 Via un [Security Advisory privé](https://github.com/teremuhamblin/WEBSupport/security/advisories/new) du dépôt.
+- 📧 Ou en contactant le mainteneur [@teremuhamblin](https://github.com/teremuhamblin) en privé.
 
 Les signalements sont traités de manière **confidentielle**. Les personnes à l'origine d'un signalement ne subissent aucune représaille.
 
@@ -65,7 +65,7 @@ Les signalements sont traités de manière **confidentielle**. Les personnes à 
 L'équipe de maintenance examine chaque signalement avec impartialité. Selon la gravité, elle peut appliquer ces mesures :
 
 | Niveau | Situation | Mesure |
-|:---:|---|---|
+|:---:| --- | --- |
 | 1️⃣ | Comportement déplacé, incident isolé | Rappel privé et explication |
 | 2️⃣ | Infraction répétée ou plus sérieuse | Avertissement officiel, modération ou suppression de contenus |
 | 3️⃣ | Comportement persistant | Suspension temporaire des interactions |

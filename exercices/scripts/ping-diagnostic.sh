@@ -13,7 +13,9 @@ besoin() {
 CIBLE="${1:-1.1.1.1}"
 NB="${2:-4}"
 valider "$CIBLE"
-[[ "$NB" =~ ^[0-9]+$ ]] && (( NB >= 1 && NB <= 100 )) || { echo "❌ Nombre invalide (1-100)" >&2; exit 2; }
+if ! [[ "$NB" =~ ^[0-9]+$ ]] || (( NB < 1 || NB > 100 )); then
+  echo "❌ Nombre invalide (1-100)" >&2; exit 2
+fi
 besoin ping "paquet iputils-ping"
 
 echo "🏓 Ping vers $CIBLE ($NB paquets)"
