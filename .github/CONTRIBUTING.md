@@ -67,6 +67,7 @@ Avant d'ouvrir une issue, vérifiez qu'elle n'existe pas déjà. Indiquez :
    ```bash
    git push origin docs/dns-ajout-dnssec
    ```
+
 7. 🔀 Ouvrez une **Pull Request** vers la branche `main`, avec une description claire de ce qui change et pourquoi.
 
 Préfixes de branche conseillés : `docs/` (contenu), `fix/` (correction), `assets/` (images), `chore/` (maintenance).
