@@ -1,3 +1,5 @@
+[![🚀 Release](https://github.com/teremuhamblin/WEBSupport/actions/workflows/release.yml/badge.svg)](https://github.com/teremuhamblin/WEBSupport/actions/workflows/release.yml)
+
 <div align="center">
 
 # 🌐 WebSupport
