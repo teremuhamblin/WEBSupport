@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: 🔍 ShellCheck
         uses: ludeeus/action-shellcheck@2.0.0
@@ -35,6 +35,9 @@ jobs:
 
       - name: ✅ Syntaxe (bash -n) et bit exécutable
         run: |
+          # Le bit exécutable n'est pas conservé par les téléversements web :
+          # on le restaure ici, comme le fait l'utilisateur après un clone.
+          chmod +x "$SCRIPTS_DIR"/*.sh
           shopt -s nullglob
           scripts=("$SCRIPTS_DIR"/*.sh)
           [ "${#scripts[@]}" -gt 0 ] || { echo "::error::Aucun script dans $SCRIPTS_DIR"; exit 1; }
@@ -52,12 +55,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: 📦 Installer les outils
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq iputils-ping traceroute dnsutils
+          chmod +x "$SCRIPTS_DIR"/*.sh
 
       - name: 🛡️ Validation des arguments (injection refusée, code 2)
         working-directory: ${{ env.SCRIPTS_DIR }}
@@ -102,12 +106,13 @@ jobs:
     timeout-minutes: 10
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: 📦 Installer les outils
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq iputils-ping traceroute dnsutils
+          chmod +x "$SCRIPTS_DIR"/*.sh
 
       - name: 📒 Diagnostic DNS de example.com
         working-directory: ${{ env.SCRIPTS_DIR }}
@@ -127,7 +132,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: 📋 yamllint
         run: |
@@ -181,7 +186,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: 📁 Fichiers obligatoires
         run: |
@@ -229,9 +234,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 20
 
