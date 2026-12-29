@@ -33,6 +33,7 @@ echo "🔢 Sauts affichés : $SAUTS"
 echo "🔇 Sauts muets    : $MUETS"
 echo "📍 Dernière ligne : $DERNIER"
 
+# shellcheck disable=SC2337 # branche atteignable selon la sortie de traceroute
 if echo "$DERNIER" | grep -q '\*'; then
   echo "🟠 La destination ne répond pas aux sondes (filtrage possible). Tester : nc -zv $CIBLE 443"
 else

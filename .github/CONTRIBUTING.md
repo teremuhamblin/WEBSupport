@@ -48,17 +48,22 @@ Avant d'ouvrir une issue, vérifiez qu'elle n'existe pas déjà. Indiquez :
 
 1. 🍴 **Forkez** le dépôt.
 2. 📥 Clonez votre fork :
+
    ```bash
    git clone https://github.com/teremuhamblin/WebSupport.git
    cd WebSupport
    ```
+
 3. 🌿 Créez une branche descriptive :
+
    ```bash
    git checkout -b docs/dns-ajout-dnssec
    ```
+
 4. ✍️ Faites vos modifications.
 5. 💾 Commitez (voir [Messages de commit](#-messages-de-commit)).
 6. 📤 Poussez la branche :
+
    ```bash
    git push origin docs/dns-ajout-dnssec
    ```

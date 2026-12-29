@@ -58,8 +58,8 @@
 
 <!-- Chaque affirmation technique doit être sourcée. -->
 
-- [ ] RFC citées (numéro et section) : 
-- [ ] Documentation officielle ou page de manuel (`man`) : 
+- [ ] RFC citées (numéro et section) :
+- [ ] Documentation officielle ou page de manuel (`man`) :
 - [ ] Mesure reproductible ou sortie de commande fournie
 - [ ] N/A (pas d'affirmation technique nouvelle)
 

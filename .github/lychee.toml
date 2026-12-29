@@ -6,7 +6,7 @@ exclude_all_private = true
 include_mail = false
 
 exclude = [
-  '<votre-utilisateur>',
+  '^https://api\.star-history\.com',
   '^https?://exemple\.fr',
   '^https?://(www\.)?example\.(com|org|net)',
   '^https://github\.com/[^/]+/WebSupport',

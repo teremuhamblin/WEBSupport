@@ -10,7 +10,7 @@ Les humains retiennent des noms, les routeurs raisonnent en adresses IP. Sans DN
 
 Un nom se lit de droite à gauche :
 
-```
+```text
 www.exemple.fr.
  │    │     │  └─ racine (le point final, souvent omis)
  │    │     └──── TLD (domaine de premier niveau) : .fr
@@ -38,7 +38,7 @@ www.exemple.fr.
 5. Le **serveur faisant autorité** donne l'adresse IP.
 6. Le résolveur met la réponse en cache et la transmet au client, qui peut ouvrir la connexion.
 
-```
+```text
 Navigateur ─▶ Résolveur ─▶ Racine
                        ─▶ TLD (.fr)
                        ─▶ Serveur autoritaire ─▶ 93.184.216.34
@@ -83,7 +83,6 @@ dig @1.1.1.1 exemple.fr       # interroger un résolveur précis
 nslookup exemple.fr           # alternative (Windows/Linux/macOS)
 
 ```
-
 
 ## 9. Résolution inverse et dépannage
 
