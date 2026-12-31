@@ -29,7 +29,7 @@
 <!-- 🟠 Qualité et gouvernance -->
 [![pre-commit](https://img.shields.io/badge/🪝_pre--commit-activé-orange?style=flat-square)](.pre-commit-config.yaml)
 [![Code de conduite](https://img.shields.io/badge/📜_Code_de_conduite-respecté-orange?style=flat-square)](.github/CODE_OF_CONDUCT.md)
-[![Conventional Commits](https://img.shields.io/badge/✍️_Commits-Conventional-orange?style=flat-square)](https://www.conventionalcommits.org/fr/v1.2.0/)
+[![Conventional Commits](https://img.shields.io/badge/✍️_Commits-Conventional-orange?style=flat-square)](https://www.conventionalcommits.org/fr/v1.0.0/)
 [![Keep a Changelog](https://img.shields.io/badge/📝_Changelog-Keep_a_Changelog-orange?style=flat-square)](CHANGELOG.md)
 
 <!-- 🟠 Activité du dépôt -->
@@ -531,17 +531,29 @@ flowchart LR
 |:---:|---|:---:|
 | `v0.1.0` | Fondations et 4 chapitres rédigés | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
 | `v0.2.0` | Exercices pratiques (`ping`, `dig`, `traceroute`) et gouvernance | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
-| `v1.2.0` | 🛠️ Fiabilisation : CI verte, liens, gouvernance | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
-| `v1.2.0` | Schémas supplémentaires (paquets, couches TCP/IP, NAT), glossaire, fiches `curl`, `nc` et IP | ![next](https://img.shields.io/badge/🎯_Prochaine_étape-orange?style=flat-square) |
-| `v1.2.0` | Relecture, HTTPS/TLS, CDN, pare-feu, traduction anglaise | ![plan](https://img.shields.io/badge/🕒_Planifié-8b949e?style=flat-square) |
+| `v0.2.1` | 🛠️ Fiabilisation : CI verte, liens, gouvernance | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v0.3.0` | Schémas supplémentaires (paquets, couches TCP/IP, NAT), glossaire, fiches `curl`, `nc` et IP | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v0.4.0` | 📘 Guide complet | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v0.5.0` | 🧪 Scripts curl et IP | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v0.6.0` | ⚙️ Configuration .github et Copilot | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v0.7.0` | 🏛️ Gouvernance | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v0.8.0` | 📜 Licences et fichiers racine | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v0.9.0` | 🧹 Finalisation | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v1.0.0` | 🏆 Finale stable | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v1.1.0` | 📂 README des dossiers | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v1.2.0` | 🧭 Restructuration | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v1.3.0` | Relecture, HTTPS/TLS, CDN, pare-feu, traduction anglaise | ![plan](https://img.shields.io/badge/📋_Planifié-6e7781?style=flat-square) |
 
 ```mermaid
 timeline
     title 🧭 Jalons de WebSupport
     v0.1.0 : 📚 4 chapitres : 🖼️ Schéma DNS
     v0.2.0 : 🧪 Fiches ping, dig, traceroute : 🤖 Scripts : 📜 Code de conduite
-    v1.2.0 : 📐 Schémas : 📖 Glossaire : 🧪 curl et nc
-    v1.2.0 : 🔐 HTTPS et TLS : 🌍 CDN et pare-feu : 🇬🇧 Anglais
+    v0.3.0 : 📐 Schémas : 📖 Glossaire : 🧪 curl et nc
+    v1.0.0 : 🏆 Finale stable
+v1.1.0 : 📂 README des dossiers
+v1.2.0 : 🧭 Restructuration
+v1.3.0 : 🔐 HTTPS et TLS : 🌍 CDN et pare-feu : 🇬🇧 Anglais
 
 ```
 
@@ -653,7 +665,7 @@ flowchart LR
 | ⚙️ CI / outillage | `ci/` | `ci:` | `ci: planifie la vérification des liens` |
 | ♻️ Refactorisation | `refactor/` | `refactor:` | `refactor: réorganise docs/03-dns.md` |
 
-Les messages suivent la convention [Conventional Commits](https://www.conventionalcommits.org/fr/v1.2.0/) : `type(portée): description à l'impératif`.
+Les messages suivent la convention [Conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/) : `type(portée): description à l'impératif`.
 
 ### 🧪 Standards pour les scripts d'exercices
 
@@ -738,8 +750,7 @@ Si ce guide vous est utile, laissez une ⭐ sur le dépôt.
 
 </div>
 
-
-## 📐 Schémas et glossaire v1.2.0
+## 📐 Schémas et glossaire v0.3.0
 
 ![Paquets](assets/schema-paquets.svg)
 
