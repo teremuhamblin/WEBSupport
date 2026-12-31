@@ -1,10 +1,40 @@
+# Changelog
+
+## [1.2.0] - 2026-12-31
+Restructuration propre du dépôt.
+
+## [1.1.0] - 2026-12-31
+README de tous les dossiers, courts et professionnels.
+
+
+## [1.0.0] - 2026-12-31
+Version finale stable : docs, scripts, .github, gouvernance.
+
+## [0.4.0] - 2026-12-31
+Guide complet.
+
+## [0.5.0] - 2026-12-31
+Scripts curl/IP.
+
+## [0.6.0] - 2026-12-31
+.github et Copilot.
+
+## [0.7.0] - 2026-12-31
+Gouvernance.
+
+## [0.8.0] - 2026-12-31
+Licences et fichiers racine.
+
+## [0.9.0] - 2026-12-31
+Finalisation.
+
 <div align="center">
 
 # 📝 Changelog
 
 ![Format](https://img.shields.io/badge/📐_Format-Keep_a_Changelog-orange?style=for-the-badge)
 ![SemVer](https://img.shields.io/badge/🏷️_Versionnage-SemVer_2.0.0-orange?style=for-the-badge)
-![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v1.0.0-orange?style=flat-square)
+![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v0.3.0-orange?style=flat-square)
 ![Langue](https://img.shields.io/badge/🇫🇷_Langue-Français-orange?style=flat-square)
 
 **Historique des changements notables de WebSupport.**
@@ -25,14 +55,6 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 <summary><b>📑 Sommaire des versions</b></summary>
 
 - [🔜 Non publié](#-non-publié)
-- [🏆 1.0.0](#-100---2026-12-31)
-- [🧹 0.9.0](#-090---2026-12-31)
-- [📜 0.8.0](#-080---2026-12-31)
-- [🏛️ 0.7.0](#-070---2026-12-31)
-- [⚙️ 0.6.0](#-060---2026-12-31)
-- [🧪 0.5.0](#-050---2026-12-31)
-- [📘 0.4.0](#-040---2026-12-31)
-- [📐 0.3.0](#-030---2026-12-31)
 - [🛠️ 0.2.1](#️-021---2026-12-29)
 - [🚀 0.2.0](#-020---2026-12-27)
 - [🌱 0.1.0](#-010---aaaa-mm-jj)
@@ -44,106 +66,6 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 ## 🔜 Non publié
 
 _Rien pour le moment._
-
----
-
-## 🏆 [1.0.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Majeure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Finale_stable-orange?style=flat-square)
-
-Version **finale stable** : le guide est complet, gouverné et publié
-en **Latest**.
-
-### ✨ Ajouté
-
-- 🏆 Publication finale v1.0.0 (Latest), annonce épinglée et roadmap
-  entièrement terminée de v0.1.0 à v1.0.0.
-
----
-
-## 🧹 [0.9.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Finalisation-orange?style=flat-square)
-
-### 🔄 Modifié
-
-- 🧹 Finalisation du contenu et de la structure avant la v1.0.0.
-
----
-
-## 📜 [0.8.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Licences_et_racine-orange?style=flat-square)
-
-### ✨ Ajouté
-
-- 📜 Licences et fichiers racine du dépôt.
-
----
-
-## 🏛️ [0.7.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Gouvernance-orange?style=flat-square)
-
-### ✨ Ajouté
-
-- 🏛️ `GOVERNANCE.md` : règles de gouvernance du projet.
-
----
-
-## ⚙️ [0.6.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Configuration-orange?style=flat-square)
-
-### ✨ Ajouté
-
-- ⚙️ Configuration `.github` et Copilot, `.editorconfig` et `.gitignore`.
-
----
-
-## 🧪 [0.5.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Scripts-orange?style=flat-square)
-
-### ✨ Ajouté
-
-- 🧪 Scripts d'exercices `curl` et adresses IP.
-
----
-
-## 📘 [0.4.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Guide_complet-orange?style=flat-square)
-
-### ✨ Ajouté
-
-- 📘 `docs/GUIDE-COMPLET.md` : guide complet du parcours.
-
----
-
-## 📐 [0.3.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Schémas_et_glossaire-orange?style=flat-square)
-
-Version **schémas et glossaire** : visualisation des mécanismes réseau,
-référence terminologique et nouvelles fiches pratiques.
-
-### ✨ Ajouté
-
-- 📐 `docs/schemas.md` : 4 schémas Mermaid (requête DNS, handshake TCP,
-  poignée de main TLS, IP publique/privée et NAT) avec lectures guidées.
-- 📖 `docs/glossaire.md` : définitions des termes clés (IP, DNS, TCP, TLS,
-  NAT, port, FAI…) avec renvois vers les guides.
-- 🧪 Fiches exercices `curl`, `nc` et adresses IP dans `exercices/`.
-- 🧭 Section « Schémas et glossaire » dans le README.
 
 ---
 
@@ -265,15 +187,7 @@ Première version : les fondations du guide.
 
 ## 🔗 Liens de comparaison
 
-[1.0.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.9.0...v1.0.0
-[0.9.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.8.0...v0.9.0
-[0.8.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.7.0...v0.8.0
-[0.7.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.6.0...v0.7.0
-[0.6.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.5.0...v0.6.0
-[0.5.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.1...v0.3.0
-[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.2.1
+[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/teremuhamblin/WebSupport/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/teremuhamblin/WebSupport/releases/tag/v0.1.0
 
