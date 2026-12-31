@@ -1,3 +1,26 @@
+# Changelog
+
+## [1.0.0] - 2026-12-31
+Version finale stable : docs, scripts, .github, gouvernance.
+
+## [0.4.0] - 2026-12-31
+Guide complet.
+
+## [0.5.0] - 2026-12-31
+Scripts curl/IP.
+
+## [0.6.0] - 2026-12-31
+.github et Copilot.
+
+## [0.7.0] - 2026-12-31
+Gouvernance.
+
+## [0.8.0] - 2026-12-31
+Licences et fichiers racine.
+
+## [0.9.0] - 2026-12-31
+Finalisation.
+
 <div align="center">
 
 # 📝 Changelog
@@ -25,7 +48,6 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 <summary><b>📑 Sommaire des versions</b></summary>
 
 - [🔜 Non publié](#-non-publié)
-- [📐 0.3.0](#-030---2026-12-31)
 - [🛠️ 0.2.1](#️-021---2026-12-29)
 - [🚀 0.2.0](#-020---2026-12-27)
 - [🌱 0.1.0](#-010---aaaa-mm-jj)
@@ -37,31 +59,6 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 ## 🔜 Non publié
 
 _Rien pour le moment._
-
----
-
-## 📐 [0.3.0] - 2026-12-31
-
-![Type](https://img.shields.io/badge/Type-Mineure-2da44e?style=flat-square)
-![Thème](https://img.shields.io/badge/Thème-Schémas_et_glossaire-orange?style=flat-square)
-
-Version **schémas et glossaire** : visualisation des mécanismes réseau,
-référence terminologique et nouvelles fiches pratiques.
-
-### ✨ Ajouté
-
-- 📐 `docs/schemas.md` : 4 schémas Mermaid (requête DNS, handshake TCP,
-  poignée de main TLS, IP publique/privée et NAT) avec lectures guidées.
-- 📖 `docs/glossaire.md` : définitions des termes clés (IP, DNS, TCP, TLS,
-  NAT, port, FAI…) avec renvois vers les guides.
-- 🧪 Fiches exercices `curl`, `nc` et adresses IP dans `exercices/`.
-- 🧭 Section « Schémas et glossaire » dans le README.
-
-### 🐛 Corrigé
-
-- ✍️ Ligne vide double dans le README (lint MD012) et ligne v0.2.1 de la
-  roadmap rétablie, v0.3.0 marquée comme terminée.
-- 🔗 Liens de comparaison du CHANGELOG alignés sur les tags publiés.
 
 ---
 
@@ -183,8 +180,7 @@ Première version : les fondations du guide.
 
 ## 🔗 Liens de comparaison
 
-[0.3.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.1...v0.3.0
-[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.2.1
+[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/teremuhamblin/WebSupport/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/teremuhamblin/WebSupport/releases/tag/v0.1.0
 

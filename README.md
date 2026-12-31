@@ -531,8 +531,8 @@ flowchart LR
 |:---:|---|:---:|
 | `v0.1.0` | Fondations et 4 chapitres rédigés | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
 | `v0.2.0` | Exercices pratiques (`ping`, `dig`, `traceroute`) et gouvernance | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
-| `v0.2.1` | 🛠️ Fiabilisation : CI verte, liens, gouvernance | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
-| `v0.3.0` | Schémas supplémentaires (paquets, couches TCP/IP, NAT), glossaire, fiches `curl`, `nc` et IP | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v1.0.0` | 🛠️ Fiabilisation : CI verte, liens, gouvernance | ![ok](https://img.shields.io/badge/✅_Terminé-2da44e?style=flat-square) |
+| `v1.0.0` | Schémas supplémentaires (paquets, couches TCP/IP, NAT), glossaire, fiches `curl`, `nc` et IP | ![next](https://img.shields.io/badge/🎯_Prochaine_étape-orange?style=flat-square) |
 | `v1.0.0` | Relecture, HTTPS/TLS, CDN, pare-feu, traduction anglaise | ![plan](https://img.shields.io/badge/🕒_Planifié-8b949e?style=flat-square) |
 
 ```mermaid
@@ -540,7 +540,7 @@ timeline
     title 🧭 Jalons de WebSupport
     v0.1.0 : 📚 4 chapitres : 🖼️ Schéma DNS
     v0.2.0 : 🧪 Fiches ping, dig, traceroute : 🤖 Scripts : 📜 Code de conduite
-    v0.3.0 : 📐 Schémas : 📖 Glossaire : 🧪 curl et nc
+    v1.0.0 : 📐 Schémas : 📖 Glossaire : 🧪 curl et nc
     v1.0.0 : 🔐 HTTPS et TLS : 🌍 CDN et pare-feu : 🇬🇧 Anglais
 
 ```
@@ -738,7 +738,8 @@ Si ce guide vous est utile, laissez une ⭐ sur le dépôt.
 
 </div>
 
-## 📐 Schémas et glossaire v0.3.0
+
+## 📐 Schémas et glossaire v1.0.0
 
 ![Paquets](assets/schema-paquets.svg)
 
