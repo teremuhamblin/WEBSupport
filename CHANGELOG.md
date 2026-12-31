@@ -4,7 +4,7 @@
 
 ![Format](https://img.shields.io/badge/📐_Format-Keep_a_Changelog-orange?style=for-the-badge)
 ![SemVer](https://img.shields.io/badge/🏷️_Versionnage-SemVer_2.0.0-orange?style=for-the-badge)
-![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v0.2.1-orange?style=flat-square)
+![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v0.3.0-orange?style=flat-square)
 ![Langue](https://img.shields.io/badge/🇫🇷_Langue-Français-orange?style=flat-square)
 
 **Historique des changements notables de WebSupport.**
@@ -64,7 +64,7 @@ d'être verte et alignement de la gouvernance.
 ### 🔄 Modifié
 
 - ⚙️ Workflows : `actions/checkout@v7` partout (fin des avertissements Node 20), `actions/setup-node@v6`, Ubuntu uniquement.
-- 🧭 README et feuille de route alignés sur la v0.2.1.
+- 🧭 README et feuille de route alignés sur la v0.3.0.
 
 ---
 
@@ -157,7 +157,7 @@ Première version : les fondations du guide.
 
 ## 🔗 Liens de comparaison
 
-[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.2.1
+[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/teremuhamblin/WebSupport/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/teremuhamblin/WebSupport/releases/tag/v0.1.0
 
