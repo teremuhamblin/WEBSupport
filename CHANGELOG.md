@@ -1,10 +1,45 @@
+# Changelog
+
+## [1.3.0] - 2026-12-31
+
+README principal raccourci, Mermaid corrigé, checklist et pull request.
+
+
+## [1.2.0] - 2026-12-31
+Restructuration propre du dépôt.
+
+## [1.1.0] - 2026-12-31
+README de tous les dossiers, courts et professionnels.
+
+
+## [1.0.0] - 2026-12-31
+Version finale stable : docs, scripts, .github, gouvernance.
+
+## [0.4.0] - 2026-12-31
+Guide complet.
+
+## [0.5.0] - 2026-12-31
+Scripts curl/IP.
+
+## [0.6.0] - 2026-12-31
+.github et Copilot.
+
+## [0.7.0] - 2026-12-31
+Gouvernance.
+
+## [0.8.0] - 2026-12-31
+Licences et fichiers racine.
+
+## [0.9.0] - 2026-12-31
+Finalisation.
+
 <div align="center">
 
 # 📝 Changelog
 
 ![Format](https://img.shields.io/badge/📐_Format-Keep_a_Changelog-orange?style=for-the-badge)
 ![SemVer](https://img.shields.io/badge/🏷️_Versionnage-SemVer_2.0.0-orange?style=for-the-badge)
-![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v1.2.0-orange?style=flat-square)
+![Dernière](https://img.shields.io/badge/🚀_Dernière_version-v0.3.0-orange?style=flat-square)
 ![Langue](https://img.shields.io/badge/🇫🇷_Langue-Français-orange?style=flat-square)
 
 **Historique des changements notables de WebSupport.**
@@ -25,16 +60,6 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 <summary><b>📑 Sommaire des versions</b></summary>
 
 - [🔜 Non publié](#-non-publié)
-- [🧭 1.2.0](#-120---2026-12-31)
-- [📂 1.1.0](#-110---2026-12-31)
-- [🏆 1.0.0](#-100---2026-12-31)
-- [🧹 0.9.0](#-090---2026-12-31)
-- [📜 0.8.0](#-080---2026-12-31)
-- [🏛️ 0.7.0](#️-070---2026-12-31)
-- [⚙️ 0.6.0](#️-060---2026-12-31)
-- [🧪 0.5.0](#-050---2026-12-31)
-- [📘 0.4.0](#-040---2026-12-31)
-- [📐 0.3.0](#-030---2026-12-31)
 - [🛠️ 0.2.1](#️-021---2026-12-29)
 - [🚀 0.2.0](#-020---2026-12-27)
 - [🌱 0.1.0](#-010---aaaa-mm-jj)
@@ -46,86 +71,6 @@ Ce fichier suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0
 ## 🔜 Non publié
 
 _Rien pour le moment._
-
----
-
-## 🧭 [1.2.0] - 2026-12-31
-
-### 🔄 Modifié
-
-- 🧭 Restructuration du dépôt et harmonisation des README de dossiers.
-
----
-
-## 📂 [1.1.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- 📂 README courts et professionnels dans `assets`, `docs`, `exercices` et `exercices/scripts`.
-
----
-
-## 🏆 [1.0.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- 🏆 Version finale stable : guide complet, scripts, gouvernance et documentation publiés.
-
----
-
-## 🧹 [0.9.0] - 2026-12-31
-
-### 🔄 Modifié
-
-- 🧹 Finalisation et relecture de l'ensemble du dépôt.
-
----
-
-## 📜 [0.8.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- 📜 Licences et fichiers racine du dépôt.
-
----
-
-## 🏛️ [0.7.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- 🏛️ Gouvernance du projet et règles de contribution.
-
----
-
-## ⚙️ [0.6.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- ⚙️ Configuration `.github` et instructions Copilot.
-
----
-
-## 🧪 [0.5.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- 🧪 Scripts de diagnostic `curl` et adresses IP.
-
----
-
-## 📘 [0.4.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- 📘 Guide complet du fonctionnement d'Internet.
-
----
-
-## 📐 [0.3.0] - 2026-12-31
-
-### ✨ Ajouté
-
-- 📐 Schémas pédagogiques et glossaire.
 
 ---
 
@@ -247,17 +192,7 @@ Première version : les fondations du guide.
 
 ## 🔗 Liens de comparaison
 
-[1.2.0]: https://github.com/teremuhamblin/WEBSupport/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/teremuhamblin/WEBSupport/compare/v1.0.0...v1.1.0
-[1.0.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.9.0...v1.0.0
-[0.9.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.8.0...v0.9.0
-[0.8.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.7.0...v0.8.0
-[0.7.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.6.0...v0.7.0
-[0.6.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.5.0...v0.6.0
-[0.5.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.1...v0.3.0
-[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.2.1
+[0.2.1]: https://github.com/teremuhamblin/WEBSupport/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/teremuhamblin/WebSupport/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/teremuhamblin/WebSupport/releases/tag/v0.1.0
 
