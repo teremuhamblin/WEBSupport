@@ -106,7 +106,6 @@ nslookup exemple.fr           # alternative (Windows/Linux/macOS)
 - Chapitre précédent : [Adresses IP](02-adresses-ip.md)
 - Chapitre suivant : [Serveurs](04-serveurs.md)
 
-
 ## Ordre de diagnostic en cas d'échec
 
 1. Vérifier l'orthographe du nom et tester un autre nom connu : si tout échoue, le problème est local ou chez le résolveur.
