@@ -105,3 +105,11 @@ nslookup exemple.fr           # alternative (Windows/Linux/macOS)
 - Voir aussi : [Internet](01-internet.md)
 - Chapitre précédent : [Adresses IP](02-adresses-ip.md)
 - Chapitre suivant : [Serveurs](04-serveurs.md)
+
+
+## Ordre de diagnostic en cas d'échec
+
+1. Vérifier l'orthographe du nom et tester un autre nom connu : si tout échoue, le problème est local ou chez le résolveur.
+2. Comparer la réponse du résolveur configuré avec celle d'un résolveur public : un écart signale un cache ou une configuration locale.
+3. Interroger le serveur faisant autorité : si sa réponse est correcte, attendre l'expiration du TTL plutôt que de modifier les enregistrements.
+4. Noter l'heure, le nom testé et les réponses obtenues avant tout changement, pour pouvoir comparer après correction.
