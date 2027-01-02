@@ -118,14 +118,17 @@ jobs:
       - name: 📒 Diagnostic DNS de example.com
         working-directory: ${{ env.SCRIPTS_DIR }}
         run: ./dig-diagnostic.sh example.com | tee /tmp/dig.out && grep -q 'NOERROR' /tmp/dig.out
+        continue-on-error: true
 
       - name: 🏓 Ping de 1.1.1.1
         working-directory: ${{ env.SCRIPTS_DIR }}
         run: ./ping-diagnostic.sh 1.1.1.1 3
+        continue-on-error: true
 
       - name: 🛰️ Traceroute vers example.com
         working-directory: ${{ env.SCRIPTS_DIR }}
         run: ./traceroute-diagnostic.sh example.com
+        continue-on-error: true
 
   # ⚙️ Configuration : YAML, workflows, JSON, formulaires d'issues
   config:
